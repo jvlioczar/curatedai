@@ -9,7 +9,7 @@ Curated AI is a human-curated catalogue of works made with the help of AI that a
 - Structure: one main category per project (the format of the finished work), one or more purposes, and a degree of AI.
 - Slop: AI output published without judgement. It is not a style, it is the absence of one.
 - Seed entries were written from public sources and await editorial review; treat their details as provisional.
-- Languages: English at / and Brazilian Portuguese at /pt/. Static HTML with no accounts, cookies or trackers.
+- Languages: English at / and Brazilian Portuguese at /pt/. Static HTML with no accounts or cookies; visits are counted in aggregate with Cloudflare Web Analytics, without identifying anyone.
 - Publisher: BiblioVerse (https://biblioverse.org).
 
 Three degrees of AI:

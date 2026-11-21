@@ -9,7 +9,7 @@ O Curated AI é um catálogo com curadoria humana de obras feitas com a ajuda de
 - Estrutura: uma categoria principal por projeto (o formato da obra final), uma ou mais finalidades e um grau de IA.
 - Slop: saída de IA publicada sem critério. Não é um estilo, é a ausência de um.
 - Entradas semente foram escritas a partir de fontes públicas e aguardam revisão editorial; trate os detalhes como provisórios.
-- Idiomas: inglês em / e português do Brasil em /pt/. HTML estático, sem contas, cookies ou rastreadores.
+- Idiomas: inglês em / e português do Brasil em /pt/. HTML estático, sem contas nem cookies; as visitas são contadas de forma agregada com o Cloudflare Web Analytics, sem identificar ninguém.
 - Publicado por BiblioVerse (https://biblioverse.org).
 
 Três graus de IA:

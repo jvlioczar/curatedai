@@ -9,6 +9,8 @@ from projects import PROJECTS, BY_ID
 from content import UI, CONTACT, COUNTRIES_PT
 
 SITE = "https://curatedai.biblioverse.org"
+CF_TOKEN = '9bf6de6d7c224050ac1c429d574b8b1c'
+CF_SNIPPET = f'''<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "{CF_TOKEN}"}}'></script><!-- End Cloudflare Web Analytics -->'''
 BUILT = datetime.date.today().isoformat()
 import rcssmin, rjsmin
 LENIS = "https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"
@@ -213,6 +215,7 @@ class Site:
 {body}
 </main>
 <footer class="foot main-col"><div class="foot-in"><p>{e(t['footer'])}</p><p><a href="{self.href(depth, self.p['about'])}">{e(t['about_link'])}</a> · <a href="{self.href(depth, self.p['about'])}#privacy">{e(t['privacy_link'])}</a> · <a href="https://biblioverse.org">BiblioVerse</a> · © {BUILT[:4]} Julio Cesar Prava</p></div></footer>
+{CF_SNIPPET}
 </body>
 </html>
 """
@@ -361,7 +364,7 @@ class Site:
 <p class="hero-lead reveal">{e(t['tagline'])}</p>
 </section>
 <div class="about">{secs}
-<section class="about-sec reveal" id="privacy"><h2>{e(t['privacyTitle'])}</h2><p>{e(t['privacy'])}</p></section>
+<section class="about-sec reveal" id="privacy"><h2>{e(t['privacyTitle'])}</h2><p>{e(t['privacy'])}</p>{t['privacyCF']}</section>
 <p class="reveal"><a class="btn pri" href="{CONTACT}" data-cursor="small">{e(t['submitCta'])}</a></p>
 </div>
 """
@@ -510,7 +513,7 @@ def main():
     t = UI["en"]
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf8", newline="\n").write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 · Curated AI</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link href="{FONTS}" rel="stylesheet"><link rel="stylesheet" href="/assets/style.min.css"></head>
-<body class="inner"><main class="main nf"><section class="page-hero"><p class="eyebrow">404</p><h1 class="page-title"><span class="wi">{e(t['notFound'])}</span></h1><p class="hero-lead">{e(t['notFoundText'])} <span lang="pt-BR">{e(UI['pt']['notFoundText'])}</span></p><p><a class="btn pri" href="/">{e(t['notFoundCta'])}</a> <a class="btn" href="/pt/" lang="pt-BR">{e(UI['pt']['notFoundCta'])}</a></p></section></main></body></html>
+<body class="inner"><main class="main nf"><section class="page-hero"><p class="eyebrow">404</p><h1 class="page-title"><span class="wi">{e(t['notFound'])}</span></h1><p class="hero-lead">{e(t['notFoundText'])} <span lang="pt-BR">{e(UI['pt']['notFoundText'])}</span></p><p><a class="btn pri" href="/">{e(t['notFoundCta'])}</a> <a class="btn" href="/pt/" lang="pt-BR">{e(UI['pt']['notFoundCta'])}</a></p></section></main>{CF_SNIPPET}</body></html>
 """)
     urls = []
     for lang in ("en", "pt"):
