@@ -138,6 +138,24 @@ The Brazilian answer to Semantle: guess the secret word by meaning, ranked by a 
 
 _Seed entry: written from public sources and awaiting editorial review._
 
+### The Global Studio (2026)
+
+- By: The Global Studio
+- Category: Websites & web apps
+- Purpose: Public utility & accessibility
+- Degree of AI: AI-assisted
+- Tools: Next.js, OpenFreeMap
+- Visit the project: https://www.theglobal.studio
+- Curated AI: https://curatedai.biblioverse.org/project/the-global-studio.html
+
+Open jobs, sports, tenders and live events from around the world on a single map and globe, each with a direct link to the original source.
+
+**Where the human came in:** The team reads job openings straight from companies' own recruiting systems, with no job-board copies and no rewriting, and lists its 38 sources.
+
+**Why it is not slop:** Data first and stated plainly: what is collected, who sees it, and a promise not to sell it or train AI on it. Pins are blurred to the neighbourhood.
+
+_Seed entry: written from public sources and awaiting editorial review._
+
 ### GOATs (2026)
 
 - By: Julio Cesar Prava / BiblioVerse
@@ -275,6 +293,26 @@ A daily word game where every guess gets a score for how close its meaning is to
 **Where the human came in:** Turner built it in a few hours in the wake of Wordle, chose the vocabulary and the scoring, and tuned the difficulty by hand; within months about two hundred thousand people played daily.
 
 **Why it is not slop:** A game that could only exist with a language model, and that uses it for one thing: a number. Nothing generated, nothing to look at, just meaning as a mechanic.
+
+_Seed entry: written from public sources and awaiting editorial review._
+
+### Thamires Lopes, portfolio (2026)
+
+- By: Thamires Lopes
+- Country: Brazil
+- Category: Websites & web apps
+- Also: Illustration & image
+- Purpose: Personal & memory, Commercial
+- Degree of AI: AI-assisted
+- Tools: HTML, CSS, JavaScript
+- Visit the project: https://thamireslopes.com
+- Curated AI: https://curatedai.biblioverse.org/project/thamires-lopes.html
+
+A designer's portfolio as an illustrated purple desk: switch the old computer on and a small operating system opens, with windows for projects, CV and gallery, plus games, a lo-fi player, Paint and a guestbook.
+
+**Where the human came in:** Lopes, a graphic and digital designer doing a master's on how older people use digital public services, designed the room and wrote every window; the case studies are her agency and in-house work.
+
+**Why it is not slop:** It has one idea, executed all the way down to the clock on the wall and the sticky notes. The games and jokes serve the work instead of hiding it.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -491,6 +529,25 @@ Point the camera at a plant, bug or animal and the app identifies it on the devi
 **Where the human came in:** The model is trained on observations verified by iNaturalist's community of naturalists, and the app was designed with children's privacy in mind.
 
 **Why it is not slop:** Curiosity rewarded instantly, backed by a real scientific database. A camera that makes you look closer.
+
+_Seed entry: written from public sources and awaiting editorial review._
+
+### ThreeUI (2026)
+
+- By: Meng To / Design+Code
+- Category: Software & tools
+- Also: Graphic design & branding
+- Purpose: Commercial, Education
+- Degree of AI: Co-created
+- Tools: Three.js, React, MCP
+- Visit the project: https://threeui.com
+- Curated AI: https://curatedai.biblioverse.org/project/threeui.html
+
+A catalogue of Three.js landing pages, scenes, shaders, buttons and text effects, with a free MIT Community edition and a paid Pro tier served to AI coding clients over MCP.
+
+**Where the human came in:** Meng To, who founded Design+Code, curates the catalogue; every Community release goes through a reviewed pull request, and each item ships with its own implementation prompt.
+
+**Why it is not slop:** The pieces are art-directed, not default: each scene has its own world, type and palette, and the source is readable code a person can open and change.
 
 _Seed entry: written from public sources and awaiting editorial review._
 

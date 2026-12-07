@@ -138,6 +138,24 @@ A resposta brasileira ao Semantle: adivinhe a palavra secreta pelo significado, 
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
+### The Global Studio (2026)
+
+- Por: The Global Studio
+- Categoria: Sites e web apps
+- Finalidade: Utilidade pública e acessibilidade
+- Grau de IA: Assistido por IA
+- Ferramentas: Next.js, OpenFreeMap
+- Visitar o projeto: https://www.theglobal.studio
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/the-global-studio.html
+
+Vagas, esportes, licitações e eventos ao vivo do mundo inteiro em um só mapa e globo, cada um com link direto para a fonte original.
+
+**Onde entrou o humano:** A equipe lê as vagas direto dos sistemas de recrutamento das empresas, sem copiar agregadores e sem reescrever anúncios, e lista suas 38 fontes.
+
+**Por que não é slop:** Dados em primeiro lugar e explicados sem rodeios: o que é coletado, quem vê, e a promessa de não vender nem treinar IA com eles. Os pinos ficam borrados no nível do bairro.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
 ### GOATs (2026)
 
 - Por: Julio Cesar Prava / BiblioVerse
@@ -275,6 +293,26 @@ Um jogo de palavras diário em que cada palpite recebe uma nota pela proximidade
 **Onde entrou o humano:** Turner o construiu em poucas horas na esteira do Wordle, escolheu o vocabulário e a pontuação e calibrou a dificuldade à mão; em meses, cerca de duzentas mil pessoas jogavam por dia.
 
 **Por que não é slop:** Um jogo que só existe por causa de um modelo de linguagem, e que o usa para uma coisa: um número. Nada gerado, nada para olhar, só o significado como mecânica.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
+### Thamires Lopes, portfolio (2026)
+
+- Por: Thamires Lopes
+- País: Brasil
+- Categoria: Sites e web apps
+- Também: Ilustração e imagem
+- Finalidade: Pessoal e memória, Comercial
+- Grau de IA: Assistido por IA
+- Ferramentas: HTML, CSS, JavaScript
+- Visitar o projeto: https://thamireslopes.com
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/thamires-lopes.html
+
+O portfólio de uma designer como uma escrivaninha ilustrada em roxo: ligue o computador antigo e abre um pequeno sistema operacional, com janelas de projetos, currículo e galeria, além de jogos, um player lo-fi, Paint e um mural de recados.
+
+**Onde entrou o humano:** Lopes, designer gráfica e digital que faz mestrado sobre a experiência de pessoas idosas em serviços públicos digitais, projetou o cenário e escreveu cada janela; os estudos de caso são trabalhos dela em agência e empresa.
+
+**Por que não é slop:** Tem uma ideia só, levada até o relógio na parede e os post-its. Os jogos e as brincadeiras servem ao trabalho em vez de escondê-lo.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -491,6 +529,25 @@ Aponte a câmera para uma planta, inseto ou animal e o app o identifica no próp
 **Onde entrou o humano:** O modelo é treinado com observações verificadas pela comunidade de naturalistas do iNaturalist, e o app foi desenhado pensando na privacidade das crianças.
 
 **Por que não é slop:** Curiosidade recompensada na hora, apoiada em um banco de dados científico real. Uma câmera que faz você olhar mais de perto.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
+### ThreeUI (2026)
+
+- Por: Meng To / Design+Code
+- Categoria: Software e ferramentas
+- Também: Design gráfico e identidade
+- Finalidade: Comercial, Educação
+- Grau de IA: Cocriado
+- Ferramentas: Three.js, React, MCP
+- Visitar o projeto: https://threeui.com
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/threeui.html
+
+Um catálogo de landing pages, cenas, shaders, botões e efeitos de texto em Three.js, com uma edição Community gratuita sob MIT e um plano Pro servido a clientes de programação com IA por MCP.
+
+**Onde entrou o humano:** Meng To, fundador do Design+Code, faz a curadoria do catálogo; cada versão da Community passa por um pull request revisado, e cada item vem com seu próprio prompt de implementação.
+
+**Por que não é slop:** As peças têm direção de arte, não estética padrão: cada cena tem seu próprio mundo, tipografia e paleta, e a fonte é código legível que uma pessoa pode abrir e alterar.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
