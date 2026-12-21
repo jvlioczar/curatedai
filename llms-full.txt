@@ -839,6 +839,42 @@ A campaign video in which David Beckham's lips are synced to nine languages so t
 
 _Seed entry: written from public sources and awaiting editorial review._
 
+### Nothin' Beats a Cheeseburger (2026)
+
+- By: Andrew Nethery (Unverified)
+- Category: Video & animation
+- Purpose: Entertainment
+- Degree of AI: Co-created
+- Tools: Google Flow, Gemini Omni, Nano Banana Pro, Gemini
+- Visit the project: https://www.youtube.com/watch?v=8lPd-D5bbEU
+- Curated AI: https://curatedai.biblioverse.org/project/nothin-beats-a-cheeseburger.html
+
+A sci-fi comedy short: Borg, an interplanetary explorer, lands at a small Midwest diner and finds the best cheeseburger in the world. Made during Google's Flow Sessions to test a hybrid workflow for commercial work.
+
+**Where the human came in:** The script was written on paper and the film shot in one day with real actors at a real diner. Google Flow added only what the budget could not: the alien, the ship, space and the beam-up. The cut has 20 live-action shots, 32 hybrid ones and just 5 fully generated.
+
+**Why it is not slop:** Its rule is stated plainly: shoot what is human, generate what is impossible. The performances, the timing and the camera work carry the comedy, and the breakdown of every shot is public.
+
+_Seed entry: written from public sources and awaiting editorial review._
+
+### Starling (2026)
+
+- By: Ian Bradley
+- Category: Video & animation
+- Purpose: Entertainment
+- Degree of AI: Co-created
+- Tools: Google Flow, Veo, Gemini Omni, Gemini
+- Visit the project: https://www.youtube.com/watch?v=yOGhinucrVc
+- Curated AI: https://curatedai.biblioverse.org/project/starling.html
+
+The trailer for an animated short set in the abandoned farmland of the American West in 2070: a lone starling looking for a place to nest wakes Terra, a dormant farm AI, and together they uncover the farm's past and start to heal the land.
+
+**Where the human came in:** Bradley wrote, directed and illustrated it: every shot, character and prop was drawn by hand, with nothing generated. Each element was then animated on its own against flat green in Google Flow and composited back onto his drawing. Jay White co-animated, and the music and sound are by Drazen Bosnjak and Q Department.
+
+**Why it is not slop:** The model never draws, it only moves what the illustrator drew, one layer at a time, so the linework, colour and composition stay his. The 11 shots took seven and a half weeks.
+
+_Seed entry: written from public sources and awaiting editorial review._
+
 ### Top Gun: Maverick, Val Kilmer's voice (2022)
 
 - By: Sonantic & Val Kilmer
@@ -874,6 +910,43 @@ Joaquin Oliver, killed in the Parkland shooting, appears in a video asking young
 **Where the human came in:** His parents wrote the message, approved every frame and chose to make the synthetic nature of the video explicit.
 
 **Why it is not slop:** The hardest ethical case in the catalogue, included because consent, authorship and purpose were handled in the open.
+
+_Seed entry: written from public sources and awaiting editorial review._
+
+### Until We Meet Again (2026)
+
+- By: Julie Wieland
+- Country: Germany
+- Category: Video & animation
+- Purpose: Entertainment
+- Degree of AI: Human-directed
+- Tools: Google Flow, Veo 3.1, Nano Banana Pro, Nano Banana 2, Gemini
+- Visit the project: https://www.youtube.com/watch?v=mi-1OPsj-_o
+- Curated AI: https://curatedai.biblioverse.org/project/until-we-meet-again.html
+
+A two-minute short in the style of stop motion: Bram, a stone golem in a forgotten forest, and Dandy, a dandelion who blooms, fades and returns every spring. The film is a loop, its last moment leading back into its first.
+
+**Where the human came in:** Wieland, an art director from Luxembourg based in Germany, researched dandelion life cycles and amber before designing the characters, and redrew them until the models could read every feature. She animated approved stills with Veo, then built her own tool to drop each clip to 8 to 12 frames per second, the stepped rhythm of real puppets.
+
+**Why it is not slop:** The handmade look is a choice made in post, not a filter: smooth generated motion was deliberately broken into steps so it would feel like miniatures shaped by hand. She presented the film on a panel at the Tribeca Festival in 2026.
+
+_Seed entry: written from public sources and awaiting editorial review._
+
+### Wobbles (2026)
+
+- By: Matt Slamowitz
+- Category: Video & animation
+- Purpose: Entertainment
+- Degree of AI: Human-directed
+- Tools: Google Flow, Nano Banana Pro, Nano Banana 2, Gemini Omni, Google Earth
+- Visit the project: https://www.youtube.com/watch?v=Lc6FMU3rFOM
+- Curated AI: https://curatedai.biblioverse.org/project/wobbles.html
+
+A short cross-country epic: when an enormous creature emerges in New York, a woman running from grief follows the creature across America. Made in Google's Flow Sessions, it premiered at the Metrograph in New York in July 2026.
+
+**Where the human came in:** Every one of the roughly 70 shots began with a start frame Slamowitz composed himself, from character, style and composition references and real locations found on Google Earth and Google Maps; only then did Gemini Omni animate it. He cut a rough edit every day and generated only what the edit needed.
+
+**Why it is not slop:** The film is fully generated, but nothing in it is left to chance: the frame is locked before anything moves, so the runner and the creature stay consistent across about 15 locations and a whole country.
 
 _Seed entry: written from public sources and awaiting editorial review._
 

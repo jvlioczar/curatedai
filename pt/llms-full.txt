@@ -839,6 +839,42 @@ Um vídeo de campanha em que os lábios de David Beckham são sincronizados em n
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
+### Nothin' Beats a Cheeseburger (2026)
+
+- Por: Andrew Nethery (Unverified)
+- Categoria: Vídeo e animação
+- Finalidade: Entretenimento
+- Grau de IA: Cocriado
+- Ferramentas: Google Flow, Gemini Omni, Nano Banana Pro, Gemini
+- Visitar o projeto: https://www.youtube.com/watch?v=8lPd-D5bbEU
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/nothin-beats-a-cheeseburger.html
+
+Uma comédia de ficção científica em curta-metragem: Borg, um explorador interplanetário, pousa numa pequena lanchonete do Meio-Oeste americano e encontra o melhor cheeseburger do mundo. Feito no programa Flow Sessions do Google para testar um fluxo híbrido para trabalhos publicitários.
+
+**Onde entrou o humano:** O roteiro foi escrito no papel e o filme rodado em um dia, com atores de verdade numa lanchonete de verdade. O Google Flow acrescentou só o que o orçamento não permitia: o alienígena, a nave, o espaço e o teletransporte. A montagem tem 20 planos filmados, 32 híbridos e apenas 5 inteiramente gerados.
+
+**Por que não é slop:** A regra é dita com todas as letras: filmar o que é humano, gerar o que é impossível. As atuações, o tempo e a câmera sustentam a comédia, e a decupagem de cada plano é pública.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
+### Starling (2026)
+
+- Por: Ian Bradley
+- Categoria: Vídeo e animação
+- Finalidade: Entretenimento
+- Grau de IA: Cocriado
+- Ferramentas: Google Flow, Veo, Gemini Omni, Gemini
+- Visitar o projeto: https://www.youtube.com/watch?v=yOGhinucrVc
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/starling.html
+
+O trailer de um curta de animação passado nas terras agrícolas abandonadas do oeste americano em 2070: um estorninho solitário em busca de um lugar para o ninho acorda Terra, uma IA agrícola adormecida, e juntos eles descobrem o passado da fazenda e começam a recuperar a terra.
+
+**Onde entrou o humano:** Bradley escreveu, dirigiu e ilustrou: cada plano, personagem e objeto foi desenhado à mão, sem nada gerado. Depois, cada elemento foi animado separadamente sobre fundo verde no Google Flow e recomposto sobre o desenho dele. Jay White coanimou, e a música e o som são de Drazen Bosnjak e Q Department.
+
+**Por que não é slop:** O modelo nunca desenha, só move o que o ilustrador desenhou, uma camada por vez, então o traço, a cor e a composição continuam sendo dele. Os 11 planos levaram sete semanas e meia.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
 ### Top Gun: Maverick, Val Kilmer's voice (2022)
 
 - Por: Sonantic & Val Kilmer
@@ -874,6 +910,43 @@ Joaquin Oliver, morto no massacre de Parkland, aparece em um vídeo pedindo que 
 **Onde entrou o humano:** Os pais escreveram a mensagem, aprovaram cada quadro e escolheram deixar explícita a natureza sintética do vídeo.
 
 **Por que não é slop:** O caso ético mais difícil do catálogo, incluído porque consentimento, autoria e propósito foram tratados às claras.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
+### Until We Meet Again (2026)
+
+- Por: Julie Wieland
+- País: Alemanha
+- Categoria: Vídeo e animação
+- Finalidade: Entretenimento
+- Grau de IA: Dirigido por humano
+- Ferramentas: Google Flow, Veo 3.1, Nano Banana Pro, Nano Banana 2, Gemini
+- Visitar o projeto: https://www.youtube.com/watch?v=mi-1OPsj-_o
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/until-we-meet-again.html
+
+Um curta de dois minutos no estilo do stop motion: Bram, um golem de pedra numa floresta esquecida, e Dandy, um dente-de-leão que floresce, murcha e volta a cada primavera. O filme é um ciclo, e o último momento leva de volta ao primeiro.
+
+**Onde entrou o humano:** Wieland, diretora de arte luxemburguesa radicada na Alemanha, pesquisou o ciclo de vida do dente-de-leão e o âmbar antes de desenhar os personagens, e os redesenhou até que os modelos conseguissem ler cada detalhe. Ela animou as imagens aprovadas com o Veo e depois criou uma ferramenta própria para baixar cada trecho para 8 a 12 quadros por segundo, o ritmo entrecortado dos bonecos de verdade.
+
+**Por que não é slop:** O aspecto artesanal é uma escolha feita na pós-produção, não um filtro: o movimento liso da geração foi quebrado de propósito em passos para parecer miniatura moldada à mão. Ela apresentou o filme num painel do Festival de Tribeca em 2026.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
+### Wobbles (2026)
+
+- Por: Matt Slamowitz
+- Categoria: Vídeo e animação
+- Finalidade: Entretenimento
+- Grau de IA: Dirigido por humano
+- Ferramentas: Google Flow, Nano Banana Pro, Nano Banana 2, Gemini Omni, Google Earth
+- Visitar o projeto: https://www.youtube.com/watch?v=Lc6FMU3rFOM
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/wobbles.html
+
+Um curto épico de estrada: quando uma criatura enorme surge em Nova York, uma mulher fugindo do luto a segue pelos Estados Unidos. Feito no programa Flow Sessions do Google, estreou no cinema Metrograph, em Nova York, em julho de 2026.
+
+**Onde entrou o humano:** Cada um dos cerca de 70 planos começou com um quadro inicial composto por Slamowitz, a partir de referências de personagem, estilo e enquadramento e de lugares reais encontrados no Google Earth e no Google Maps; só depois o Gemini Omni o animou. Ele montava uma versão bruta todo dia e só gerava o que a montagem pedia.
+
+**Por que não é slop:** O filme é inteiramente gerado, mas nada nele fica por conta do acaso: o quadro é travado antes de qualquer movimento, então a corredora e a criatura se mantêm consistentes em cerca de 15 lugares e por um país inteiro.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
