@@ -802,6 +802,24 @@ Um comercial de trinta segundos deliberadamente caótico, gerado com Veo 3 por c
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
+### A Lucky Greyhound (2026)
+
+- Por: Matías Collado
+- Categoria: Vídeo e animação
+- Finalidade: Ativismo e causas, Entretenimento
+- Grau de IA: Cocriado
+- Ferramentas: Google Flow, Gemini Omni, Nano Banana, Blender
+- Visitar o projeto: https://www.youtube.com/watch?v=aASk4c9IzvM
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/a-lucky-greyhound.html
+
+Um curta de dois minutos contado inteiramente pelos olhos de um galgo: nasce numa ninhada, é posto para correr, é descartado e por fim escolhido por uma família. Cada plano começou como um vídeo de celular gravado na casa do diretor; o filme foi feito em parceria com o Google Flow.
+
+**Onde entrou o humano:** Collado gravou os 64 planos com um iPhone na altura de um cachorro, usando objetos da casa como substitutos: um varal de roupas no lugar do canil, uma meia sobre uma lanterna no lugar do focinho, o próprio Jack Russell do diretor no lugar dos outros cães. O Gemini Omni transformou cada vídeo no plano final, guiado por uma imagem de referência para cada personagem e lugar recorrente.
+
+**Por que não é slop:** A câmera é humana: cada movimento, enquadramento e tempo vem de imagens que o diretor gravou, então o filme mantém um ponto de vista em vez de variar de uma geração para outra. O processo inteiro está publicado plano a plano, com os prompts e até as primeiras tentativas que deram errado.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
 ### Malaria Must Die (2019)
 
 - Por: Malaria No More & Synthesia

@@ -802,6 +802,24 @@ A deliberately chaotic thirty-second spot generated with Veo 3 for about two tho
 
 _Seed entry: written from public sources and awaiting editorial review._
 
+### A Lucky Greyhound (2026)
+
+- By: Matías Collado
+- Category: Video & animation
+- Purpose: Activism & causes, Entertainment
+- Degree of AI: Co-created
+- Tools: Google Flow, Gemini Omni, Nano Banana, Blender
+- Visit the project: https://www.youtube.com/watch?v=aASk4c9IzvM
+- Curated AI: https://curatedai.biblioverse.org/project/a-lucky-greyhound.html
+
+A two-minute short told entirely through a greyhound's eyes: born into a litter, raced, discarded, then chosen by a family. Every shot began as a phone clip filmed around the director's home, and the film was made in partnership with Google Flow.
+
+**Where the human came in:** Collado filmed all 64 shots on an iPhone at dog height, with household stand-ins: a drying rack for the kennel, a sock over a flashlight for the snout, the director's own Jack Russell for the other dogs. Gemini Omni turned each clip into the finished shot, guided by a reference image for every recurring character and place.
+
+**Why it is not slop:** The camera is human: every movement, framing and beat comes from footage the director shot, so the film keeps one point of view instead of drifting from generation to generation. The whole process is published shot by shot, prompts and failed first passes included.
+
+_Seed entry: written from public sources and awaiting editorial review._
+
 ### Malaria Must Die (2019)
 
 - By: Malaria No More & Synthesia

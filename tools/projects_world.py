@@ -114,4 +114,12 @@ WORLD = [
       "Mais um marco que uma obra-prima. Obrigou o mercado de arte a decidir se uma saída escolhida é uma obra, e a disputa de crédito pelo código emprestado faz parte da lição.",
       url="https://www.obvious-art.com", country="France"),
     # ---------- data & science ----------
+    p("a-lucky-greyhound", "A Lucky Greyhound", 2026, "Matías Collado", "video", ["activism", "entertainment"], "cocreated", ["Google Flow", "Gemini Omni", "Nano Banana", "Blender"],
+      "A two-minute short told entirely through a greyhound's eyes: born into a litter, raced, discarded, then chosen by a family. Every shot began as a phone clip filmed around the director's home, and the film was made in partnership with Google Flow.",
+      "Um curta de dois minutos contado inteiramente pelos olhos de um galgo: nasce numa ninhada, é posto para correr, é descartado e por fim escolhido por uma família. Cada plano começou como um vídeo de celular gravado na casa do diretor; o filme foi feito em parceria com o Google Flow.",
+      "Collado filmed all 64 shots on an iPhone at dog height, with household stand-ins: a drying rack for the kennel, a sock over a flashlight for the snout, the director's own Jack Russell for the other dogs. Gemini Omni turned each clip into the finished shot, guided by a reference image for every recurring character and place.",
+      "Collado gravou os 64 planos com um iPhone na altura de um cachorro, usando objetos da casa como substitutos: um varal de roupas no lugar do canil, uma meia sobre uma lanterna no lugar do focinho, o próprio Jack Russell do diretor no lugar dos outros cães. O Gemini Omni transformou cada vídeo no plano final, guiado por uma imagem de referência para cada personagem e lugar recorrente.",
+      "The camera is human: every movement, framing and beat comes from footage the director shot, so the film keeps one point of view instead of drifting from generation to generation. The whole process is published shot by shot, prompts and failed first passes included.",
+      "A câmera é humana: cada movimento, enquadramento e tempo vem de imagens que o diretor gravou, então o filme mantém um ponto de vista em vez de variar de uma geração para outra. O processo inteiro está publicado plano a plano, com os prompts e até as primeiras tentativas que deram errado.",
+      url="https://www.youtube.com/watch?v=aASk4c9IzvM"),
 ]
