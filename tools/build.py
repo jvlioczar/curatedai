@@ -9,6 +9,7 @@ from projects import PROJECTS, BY_ID
 from content import UI, CONTACT, COUNTRIES_PT
 
 SITE = "https://curatedai.biblioverse.org"
+MOVED = {"top-gun-maverick-voice": "val-kilmer-voice"}  # id antigo: id novo
 CF_TOKEN = '9bf6de6d7c224050ac1c429d574b8b1c'
 CF_SNIPPET = f'''<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "{CF_TOKEN}"}}'></script><!-- End Cloudflare Web Analytics -->'''
 BUILT = datetime.date.today().isoformat()
@@ -510,6 +511,12 @@ def main():
             if m and m.group(1) not in ids:
                 os.remove(os.path.join(ROOT, d, fn))
                 print("removido:", d, fn)
+    # endereços antigos: página mínima que leva ao novo id
+    for old, new in MOVED.items():
+        for d, pre in (("project", ""), (os.path.join("pt", "projeto"), "pt/")):
+            to = f"{SITE}/{pre}{'projeto' if pre else 'project'}/{new}.html"
+            open(os.path.join(ROOT, d, old + ".html"), "w", encoding="utf8", newline="\n").write(
+                f'<!doctype html>\n<html lang="{"pt-BR" if pre else "en"}"><head><meta charset="utf-8"><title>Curated AI</title><meta name="robots" content="noindex"><link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0; url={new}.html"></head><body><a href="{new}.html">{to}</a></body></html>\n')
     t = UI["en"]
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf8", newline="\n").write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 · Curated AI</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link href="{FONTS}" rel="stylesheet"><link rel="stylesheet" href="/assets/style.min.css"></head>

@@ -38,30 +38,30 @@ Three degrees of AI:
 - [Australian Culture](https://curatedai.biblioverse.org/project/australian-culture.html): 2026, Julio Cesar Prava / BiblioVerse. Co-created. A guide to understand Australia and Australians: famous Aussies, cities, food, slang dictionary, key dates, brands and curiosities, in English and Portuguese.
 - [Blob Opera](https://curatedai.biblioverse.org/project/blob-opera.html): 2020, David Li with Google Arts & Culture. Co-created. Four blobs sing opera as you drag them up and down, harmonising in real time with voices learned from sixteen hours of four real singers.
 - [Brazilian Culture](https://curatedai.biblioverse.org/project/brazilian-culture.html): 2026, Julio Cesar Prava / BiblioVerse. Co-created. A journey to understand Brazil and Brazilians, built for foreigners: people, cities, food, music, dates and curiosities, in English and Portuguese.
-- [Contexto](https://curatedai.biblioverse.org/project/contexto.html): 2022, Nildo Junior. Co-created. The Brazilian answer to Semantle: guess the secret word by meaning, ranked by a language model, which became the big word game of early 2023 far beyond Brazil.
+- [Contexto](https://curatedai.biblioverse.org/project/contexto.html): 2022, Nildo Junior. Co-created. The Brazilian answer to Semantle: guess the secret word by meaning, ranked by a language model. At its peak in Brazil about 300,000 people played in a single day, by the creator's estimate.
 - [The Global Studio](https://curatedai.biblioverse.org/project/the-global-studio.html): 2026, The Global Studio. AI-assisted. Open jobs, sports, tenders and live events from around the world on a single map and globe, each with a direct link to the original source.
 - [GOATs](https://curatedai.biblioverse.org/project/goats.html): 2026, Julio Cesar Prava / BiblioVerse. Co-created. Who is the greatest athlete of all time in each sport? GOATs, legends, stars and prospects across more than 300 disciplines, each with sources and a verification level.
-- [Google Flood Hub](https://curatedai.biblioverse.org/project/flood-hub.html): 2022, Google Research. AI-assisted. A public site with river flood forecasts up to seven days ahead, built for regions without gauges, covering eighty countries since 2023.
-- [The Infinite Conversation](https://curatedai.biblioverse.org/project/infinite-conversation.html): 2022, Giacomo Miceli. Human-directed. An endless, never-repeating conversation between synthetic versions of Werner Herzog and Slavoj Žižek, with a new segment added every day.
+- [Google Flood Hub](https://curatedai.biblioverse.org/project/flood-hub.html): 2022, Google Research. AI-assisted. A public site with river flood forecasts up to seven days ahead, useful even in regions that lacked data, covering more than 150 countries.
+- [The Infinite Conversation](https://curatedai.biblioverse.org/project/infinite-conversation.html): 2022, Giacomo Miceli. Human-directed. An endless, never-repeating conversation between synthetic versions of Werner Herzog and Slavoj Žižek.
 - [Make Real](https://curatedai.biblioverse.org/project/make-real.html): 2023, tldraw. Co-created. Draw a rough interface on a whiteboard, press one button, and a working prototype appears next to your sketch, ready to click.
 - [Mihaela Matei, portfolio](https://curatedai.biblioverse.org/project/mihaela-matei.html): 2026, Mihaela Matei. Co-created. A UI/UX designer's portfolio built on Lovable: a dark, cinematic single page with chapters, kinetic type, a flaming 3D object in the hero and small toys hidden in the text.
-- [Quick, Draw!](https://curatedai.biblioverse.org/project/quick-draw.html): 2016, Google Creative Lab. Co-created. A game that asks you to doodle an object in twenty seconds while a neural network guesses what it is, which quietly collected the largest doodle dataset in the world.
+- [Quick, Draw!](https://curatedai.biblioverse.org/project/quick-draw.html): 2016, Google Creative Lab. Co-created. A game that asks you to doodle an object in twenty seconds while a neural network guesses what it is, which gathered an open dataset of 50 million drawings.
 - [Semantle](https://curatedai.biblioverse.org/project/semantle.html): 2022, David Turner. Co-created. A daily word game where every guess gets a score for how close its meaning is to the secret word, computed by a word-embedding model.
 - [Thamires Lopes, portfolio](https://curatedai.biblioverse.org/project/thamires-lopes.html): 2026, Thamires Lopes. AI-assisted. A designer's portfolio as an illustrated purple desk: switch the old computer on and a small operating system opens, with windows for projects, CV and gallery, plus games, a lo-fi player, Paint and a guestbook.
-- [This Person Does Not Exist](https://curatedai.biblioverse.org/project/this-person-does-not-exist.html): 2019, Phillip Wang. Human-directed. A single page that shows a new photorealistic face on every reload, none of which belongs to a real person.
+- [This Person Does Not Exist](https://curatedai.biblioverse.org/project/this-person-does-not-exist.html): 2019, Phillip Wang. Human-directed. A single page that shows a new photorealistic face on every reload, none of which belongs to a real person. In late 2026 it still worked, but its domain was up for sale.
 - [Types of Rock](https://curatedai.biblioverse.org/project/types-of-rock.html): 2026, Julio Cesar Prava / BiblioVerse. Co-created. The theory of evolution applied to rock music: 97 genres on an interactive tree with history, sound, genealogy and the greatest artists of each.
 
 ## Software & tools
 
-- [ArtCraft Crafting Apps](https://curatedai.biblioverse.org/project/artcraft.html): 2026, Brandon Thomas / ArtCraft. Human-directed. Seven free, open-source desktop apps written in Rust to replace Photoshop, Premiere, Lightroom and the rest of Adobe's suite, coded with AI in a matter of days.
+- [ArtCraft Crafting Apps](https://curatedai.biblioverse.org/project/artcraft.html): 2026, Brandon Thomas / ArtCraft. Human-directed. Free, open-source desktop apps written in Rust, seven at launch and more since, to replace Photoshop, Premiere, Lightroom and the rest of Adobe's suite, coded with AI in a matter of days.
 - [Be My AI](https://curatedai.biblioverse.org/project/be-my-ai.html): 2023, Be My Eyes & OpenAI. AI-assisted. Blind and low-vision users photograph anything and receive a detailed description, with a human volunteer one tap away.
 - [Bitchat](https://curatedai.biblioverse.org/project/bitchat.html): 2025, Jack Dorsey. Human-directed. A messenger that works with no internet, hopping between phones over Bluetooth, written by Twitter's co-founder in a weekend with an AI coding agent.
-- [Cal AI](https://curatedai.biblioverse.org/project/cal-ai.html): 2024, Zach Yadegari & Henry Langmack. AI-assisted. Photograph your plate and the app estimates its calories. Built by two eighteen-year-olds, it passed five million downloads in eight months by the founders' count.
-- [Deep Nostalgia](https://curatedai.biblioverse.org/project/deep-nostalgia.html): 2021, MyHeritage with D-ID. Human-directed. Upload an old family photo and the face blinks, turns and smiles. Tens of millions of ancestors were animated in the first weeks.
+- [Cal AI](https://curatedai.biblioverse.org/project/cal-ai.html): 2024, Zach Yadegari & Henry Langmack. AI-assisted. Photograph your plate and the app estimates its calories. Started by two high-school friends, it passed 15 million downloads and was bought by MyFitnessPal in 2026.
+- [Deep Nostalgia](https://curatedai.biblioverse.org/project/deep-nostalgia.html): 2021, MyHeritage with D-ID. Human-directed. Upload an old family photo and the face blinks, turns and smiles. The company counted 50 million animations in the first 18 days.
 - [Khanmigo](https://curatedai.biblioverse.org/project/khanmigo.html): 2023, Khan Academy. AI-assisted. A tutor that refuses to give the answer: it asks questions, hints and checks the student's reasoning instead.
 - [Merlin Bird ID: Sound ID](https://curatedai.biblioverse.org/project/merlin-sound-id.html): 2021, Cornell Lab of Ornithology. AI-assisted. Hold up your phone and the app names the birds singing around you, live, even when several sing at once.
 - [Seeing AI](https://curatedai.biblioverse.org/project/seeing-ai.html): 2017, Microsoft (Saqib Shaikh). AI-assisted. A free app that narrates the world for blind users: reads text and documents, recognises people and products, describes scenes and currency.
-- [Seek by iNaturalist](https://curatedai.biblioverse.org/project/seek-inaturalist.html): 2018, iNaturalist (California Academy of Sciences & National Geographic). AI-assisted. Point the camera at a plant, bug or animal and the app identifies it on the device, with badges for kids and no account required.
+- [Seek by iNaturalist](https://curatedai.biblioverse.org/project/seek-inaturalist.html): 2018, iNaturalist. AI-assisted. Point the camera at a plant, bug or animal and the app identifies it on the device, with badges for kids and no account required.
 - [ThreeUI](https://curatedai.biblioverse.org/project/threeui.html): 2026, Meng To / Design+Code. Co-created. A catalogue of Three.js landing pages, scenes, shaders, buttons and text effects, with a free MIT Community edition and a paid Pro tier served to AI coding clients over MCP.
 
 ## Games & interactive
@@ -70,23 +70,22 @@ Three degrees of AI:
 - [fly.pieter.com](https://curatedai.biblioverse.org/project/fly-pieter.html): 2025, Pieter Levels. Human-directed. A multiplayer flight simulator in the browser, coded almost entirely by prompting, that went viral and sold in-game ads.
 - [Infinite Craft](https://curatedai.biblioverse.org/project/infinite-craft.html): 2024, Neal Agarwal. Co-created. A browser game where you drag two words together and a language model decides what they become, forever.
 - [Oasis](https://curatedai.biblioverse.org/project/oasis.html): 2024, Decart & Etched. Human-directed. A playable Minecraft-like world with no game engine: every frame is generated by a model from your keyboard and mouse input, in real time.
-- [Suck Up!](https://curatedai.biblioverse.org/project/suck-up.html): 2023, Proxima. Co-created. You are a vampire who must talk his way into people's homes; every neighbour is a language-model character who can be convinced or offended.
-- [Whispers from the Star](https://curatedai.biblioverse.org/project/whispers-from-the-star.html): 2025, Anuttacon. Co-created. You keep an astronaut named Stella alive on an alien planet by talking to her, by text, voice or video call. There is no quest line; what you say is the game.
+- [Suck Up!](https://curatedai.biblioverse.org/project/suck-up.html): 2024, Proxima. Co-created. You are a vampire who must talk his way into people's homes; every neighbour is a language-model character who can be convinced or offended.
+- [Whispers from the Star](https://curatedai.biblioverse.org/project/whispers-from-the-star.html): 2025, Anuttacon. Co-created. You kept an astronaut named Stella alive on an alien planet by talking to her in real time. The studio shut the game down on 24 December 2026.
 
 ## Video & animation
 
 - [Air Head](https://curatedai.biblioverse.org/project/air-head.html): 2024, Shy Kids. Human-directed. A short film about a man with a balloon for a head, one of the first narrative pieces made with Sora.
-- [The Crow](https://curatedai.biblioverse.org/project/the-crow.html): 2022, Glenn Marshall. Co-created. A dance performance filmed in a studio and re-painted frame by frame by an image model guided by the prompt of a crow.
+- [The Crow](https://curatedai.biblioverse.org/project/the-crow.html): 2022, Glenn Marshall. Co-created. An existing dance film, Painted, re-painted frame by frame by an image model guided by the prompt of a crow.
 - [Dalí Lives](https://curatedai.biblioverse.org/project/dali-lives.html): 2019, The Dalí Museum & Goodby Silverstein & Partners. Human-directed. Visitors to the Dalí Museum in Florida are greeted by a life-size Salvador Dalí who talks about his life and takes a selfie with them.
 - [El Eternauta](https://curatedai.biblioverse.org/project/el-eternauta.html): 2025, K&S Films & Netflix, with Eyeline Studios. AI-assisted. The first Netflix original with generative AI in its final footage: a building collapse in Buenos Aires that the show's budget could not have covered the traditional way.
 - [The Frost](https://curatedai.biblioverse.org/project/the-frost.html): 2023, Waymark. Human-directed. A twelve-minute science-fiction film in which every shot started as a DALL·E 2 image, later animated.
-- [The Heart Part 5](https://curatedai.biblioverse.org/project/heart-part-5.html): 2022, Kendrick Lamar & Dave Free, with Deep Voodoo. AI-assisted. A single-take music video in which Kendrick Lamar's face morphs into O.J. Simpson, Kanye West, Will Smith, Kobe Bryant and Nipsey Hussle as the verses change perspective.
+- [The Heart Part 5](https://curatedai.biblioverse.org/project/heart-part-5.html): 2022, Kendrick Lamar & Dave Free, with Deep Voodoo. AI-assisted. A music video in which Kendrick Lamar's face morphs into O.J. Simpson, Kanye West, Will Smith, Jussie Smollett, Kobe Bryant and Nipsey Hussle as the verses change perspective.
 - [Kalshi NBA Finals ad](https://curatedai.biblioverse.org/project/kalshi-nba-finals.html): 2025, PJ Accetturo for Kalshi. Human-directed. A deliberately chaotic thirty-second spot generated with Veo 3 for about two thousand dollars of prompting, aired during the 2025 NBA Finals.
-- [A Lucky Greyhound](https://curatedai.biblioverse.org/project/a-lucky-greyhound.html): 2026, Matías Collado. Co-created. A two-minute short told entirely through a greyhound's eyes: born into a litter, raced, discarded, then chosen by a family. Every shot began as a phone clip filmed around the director's home, and the film was made in partnership with Google Flow.
-- [Malaria Must Die](https://curatedai.biblioverse.org/project/malaria-must-die.html): 2019, Malaria No More & Synthesia. AI-assisted. A campaign video in which David Beckham's lips are synced to nine languages so that survivors' voices speak through him.
+- [A Lucky Greyhound](https://curatedai.biblioverse.org/project/a-lucky-greyhound.html): 2026, Matías Collado. Co-created. A two-minute short told entirely through a greyhound's eyes: born into a litter, made to race, discarded, then chosen by a family. Every shot began as a phone clip filmed around the director's home, and the film was made in partnership with Google Flow.
+- [Malaria Must Die](https://curatedai.biblioverse.org/project/malaria-must-die.html): 2019, Malaria No More & Synthesia. AI-assisted. A campaign video in which David Beckham's lips are synced to nine languages so that the voices of survivors and doctors speak through him.
 - [Nothin' Beats a Cheeseburger](https://curatedai.biblioverse.org/project/nothin-beats-a-cheeseburger.html): 2026, Andrew Nethery (Unverified). Co-created. A sci-fi comedy short: Borg, an interplanetary explorer, lands at a small Midwest diner and finds the best cheeseburger in the world. Made during Google's Flow Sessions to test a hybrid workflow for commercial work.
 - [Starling](https://curatedai.biblioverse.org/project/starling.html): 2026, Ian Bradley. Co-created. The trailer for an animated short set in the abandoned farmland of the American West in 2070: a lone starling looking for a place to nest wakes Terra, a dormant farm AI, and together they uncover the farm's past and start to heal the land.
-- [Top Gun: Maverick, Val Kilmer's voice](https://curatedai.biblioverse.org/project/top-gun-maverick-voice.html): 2022, Sonantic & Val Kilmer. AI-assisted. Val Kilmer, who lost his speaking voice to throat cancer, returned as Iceman with a synthetic version of his own voice built from old recordings.
 - [Unfinished Votes](https://curatedai.biblioverse.org/project/unfinished-votes.html): 2020, Change the Ref & McCann Health. Human-directed. Joaquin Oliver, killed in the Parkland shooting, appears in a video asking young people to vote for gun reform, made with his parents.
 - [Until We Meet Again](https://curatedai.biblioverse.org/project/until-we-meet-again.html): 2026, Julie Wieland. Human-directed. A two-minute short in the style of stop motion: Bram, a stone golem in a forgotten forest, and Dandy, a dandelion who blooms, fades and returns every spring. The film is a loop, its last moment leading back into its first.
 - [Wobbles](https://curatedai.biblioverse.org/project/wobbles.html): 2026, Matt Slamowitz. Human-directed. A short cross-country epic: when an enormous creature emerges in New York, a woman running from grief follows the creature across America. Made in Google's Flow Sessions, it premiered at the Metrograph in New York in July 2026.
@@ -97,12 +96,13 @@ Three degrees of AI:
 - [Now and Then](https://curatedai.biblioverse.org/project/now-and-then.html): 2023, The Beatles. AI-assisted. The last Beatles song, finished from a 1970s John Lennon demo after machine learning separated his voice from the piano.
 - [PROTO](https://curatedai.biblioverse.org/project/proto.html): 2019, Holly Herndon. Co-created. An album recorded with Spawn, a neural network Herndon trained on her own voice and on a choir of collaborators.
 - [Rep. Jennifer Wexton's voice](https://curatedai.biblioverse.org/project/wexton-voice.html): 2024, Jennifer Wexton & ElevenLabs. AI-assisted. A congresswoman who lost her speech to a neurological disease addressed the House of Representatives in a clone of her own voice, built from recordings made before her diagnosis.
+- [Val Kilmer's voice](https://curatedai.biblioverse.org/project/val-kilmer-voice.html): 2021, Sonantic & Val Kilmer. AI-assisted. Val Kilmer lost his speaking voice after throat cancer. In 2021 the company Sonantic worked with him on a synthetic version, modelled on old recordings.
 
 ## Illustration & image
 
 - [Deep Empathy](https://curatedai.biblioverse.org/project/deep-empathy.html): 2017, MIT Media Lab & UNICEF. Human-directed. Photos of Boston, London and other cities rendered as if they had suffered the war in Syria, to make distant suffering feel near.
 - [Théâtre D'opéra Spatial](https://curatedai.biblioverse.org/project/theatre-dopera-spatial.html): 2022, Jason M. Allen. Human-directed. The Midjourney image that won first place in the digital art category of the Colorado State Fair and started the debate about AI in art competitions.
-- [Zarya of the Dawn](https://curatedai.biblioverse.org/project/zarya-of-the-dawn.html): 2022, Kris Kashtanova. Human-directed. A short graphic novel whose images were generated with Midjourney and whose text, layout and story were written by its author.
+- [Zarya of the Dawn](https://curatedai.biblioverse.org/project/zarya-of-the-dawn.html): 2022, Kris Kashtanova. Human-directed. A short graphic novel whose images were generated with Midjourney and whose text, layout and story are by Kashtanova.
 
 ## Graphic design & branding
 
@@ -113,29 +113,29 @@ Three degrees of AI:
 
 ## Writing & publishing
 
-- [Death of an Author](https://curatedai.biblioverse.org/project/death-of-an-author.html): 2023, Aidan Marchine (Stephen Marche). Co-created. A murder-mystery novella written with three language models, published by Pushkin Industries with the process in the open.
+- [Death of an Author](https://curatedai.biblioverse.org/project/death-of-an-author.html): 2023, Aidan Marchine (Stephen Marche). Human-directed. A murder-mystery novella written with three language models, published by Pushkin Industries with the process in the open.
 - [Pharmako-AI](https://curatedai.biblioverse.org/project/pharmako-ai.html): 2020, K Allado-McDowell. Co-created. The first book co-written with GPT-3: a dialogue about ecology, memory and consciousness in which both voices are printed.
-- [Sympathy Tower Tokyo](https://curatedai.biblioverse.org/project/sympathy-tower-tokyo.html): 2024, Rie Kudan. AI-assisted. The novel that won Japan's Akutagawa Prize, after which its author said about five percent of the text was taken verbatim from ChatGPT.
+- [Sympathy Tower Tokyo](https://curatedai.biblioverse.org/project/sympathy-tower-tokyo.html): 2024, Rie Qudan. AI-assisted. The novel that won Japan's Akutagawa Prize, after which its author said about five percent of the text was taken verbatim from ChatGPT.
 - [The Way of Code](https://curatedai.biblioverse.org/project/the-way-of-code.html): 2025, Rick Rubin & Anthropic. Co-created. The Tao Te Ching rewritten as eighty-one meditations on vibe coding, each paired with an interactive artwork the reader can remix by prompting.
 
 ## Education & explainers
 
 - [AI History Timeline](https://curatedai.biblioverse.org/project/ai-history-timeline.html): 2026, Julio Cesar Prava / BiblioVerse. Co-created. A free bilingual museum of artificial intelligence, from Ada Lovelace in 1843 to today, with every milestone backed by two press articles, plus a glossary and free courses.
-- [Guia de Argumentação](https://curatedai.biblioverse.org/project/guia-de-argumentacao.html): 2026, Julio Cesar Prava / BiblioVerse. Co-created. A free course in 151 chapters on how to argue for animals, built from a twelve-volume ethics series and generated as a static site.
+- [Guia de Argumentação](https://curatedai.biblioverse.org/project/guia-de-argumentacao.html): 2026, Julio Cesar Prava / BiblioVerse. Co-created. A free guide with more than 300 arguments on how to argue for animals, built from a twelve-volume ethics series and generated as a static site.
 
 ## Data & science
 
-- [AlphaFold Protein Structure Database](https://curatedai.biblioverse.org/project/alphafold-db.html): 2021, Google DeepMind & EMBL-EBI. AI-assisted. Predicted 3D structures for over 200 million proteins, free to anyone, covering nearly every organism with a sequenced genome.
+- [AlphaFold Protein Structure Database](https://curatedai.biblioverse.org/project/alphafold-db.html): 2021, Google DeepMind & EMBL-EBI. AI-assisted. Predicted 3D structures for over 200 million proteins, free to anyone, covering nearly all catalogued proteins known to science.
 
 ## 3D, product & space
 
-- [A.I. chair](https://curatedai.biblioverse.org/project/ai-chair.html): 2019, Philippe Starck, Kartell & Autodesk. Co-created. A chair designed by asking generative software to hold a body with the least material, then edited by a designer until it looked like a chair.
+- [A.I. chair](https://curatedai.biblioverse.org/project/ai-chair.html): 2019, Philippe Starck, Kartell & Autodesk. Co-created. A chair born from a question Philippe Starck put to generative software: how can a body rest using the least amount of material?
 
 ## Art & experimental
 
 - [Portrait of Edmond de Belamy](https://curatedai.biblioverse.org/project/edmond-de-belamy.html): 2018, Obvious. Human-directed. The first AI-generated artwork sold by a major auction house: a blurred portrait signed with the model's loss function, sold at Christie's for 432,500 dollars.
 - [Sunspring](https://curatedai.biblioverse.org/project/sunspring.html): 2016, Oscar Sharp & Ross Goodwin. Human-directed. A nine-minute film whose screenplay was written entirely by a recurrent neural network and performed straight by human actors.
-- [Unsupervised](https://curatedai.biblioverse.org/project/unsupervised.html): 2022, Refik Anadol. Co-created. A wall-sized moving painting at MoMA, generated from the museum's own collection and reacting to light, sound and movement in the lobby.
+- [Unsupervised](https://curatedai.biblioverse.org/project/unsupervised.html): 2022, Refik Anadol. Co-created. A wall-sized moving painting shown at MoMA in 2022 and 2023, generated from the museum's own collection and reacting to light, sound, movement and the weather.
 
 ## About
 

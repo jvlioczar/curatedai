@@ -92,9 +92,9 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 Quatro bolhas cantam ópera enquanto você as arrasta para cima e para baixo, harmonizando em tempo real com vozes aprendidas de dezesseis horas de quatro cantores reais.
 
-**Onde entrou o humano:** Li desenhou as bolhas, a interação e as regras de harmonia; os cantores foram creditados e gravados para isso; o modelo só produz o que aprendeu que a ópera soa.
+**Onde entrou o humano:** Li desenhou as bolhas, a interação e as regras de harmonia; os cantores foram creditados e gravados para isso; o modelo canta só a partir do que aprendeu com eles.
 
-**Por que não é slop:** Alegre, instantâneo e honesto sobre o que você ouve: não os cantores, mas a ideia que a máquina faz deles. Ainda o brinquedo de aprendizado de máquina mais jogado da web.
+**Por que não é slop:** Alegre, instantâneo e honesto sobre o que você ouve: não os cantores, mas a ideia que a máquina faz deles.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -126,15 +126,15 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Também: Jogos e interativos
 - Finalidade: Entretenimento
 - Grau de IA: Cocriado
-- Ferramentas: Word embeddings
+- Ferramentas: GloVe word embeddings
 - Visitar o projeto: https://contexto.me
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/contexto.html
 
-A resposta brasileira ao Semantle: adivinhe a palavra secreta pelo significado, ranqueada por um modelo de linguagem, que virou o grande jogo de palavras do início de 2023 muito além do Brasil.
+A resposta brasileira ao Semantle: adivinhe a palavra secreta pelo significado, ranqueada por um modelo de linguagem. No auge no Brasil, cerca de 300 mil pessoas jogaram em um só dia, pela estimativa do criador.
 
-**Onde entrou o humano:** Um engenheiro brasileiro morando na Noruega quis o jogo em português, refez com um ranking em vez de uma nota, limpou as listas de palavras e adicionou o botão de compartilhar que o fez espalhar.
+**Onde entrou o humano:** Um engenheiro brasileiro morando na Noruega quis o jogo em português, refez com um ranking em vez de uma nota e tratou o compartilhamento do resultado como parte do design desde o início.
 
-**Por que não é slop:** Uma versão melhor da ideia de outra pessoa, feita para uma língua que o original ignorava. O ranking é mais amigável que a nota, e o mundo adotou.
+**Por que não é slop:** Uma versão melhor da ideia de outra pessoa, feita para uma língua que o original ignorava. O ranking é mais amigável que a nota.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -185,14 +185,14 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Utilidade pública e acessibilidade, Ciência e saúde
 - Grau de IA: Assistido por IA
 - Ferramentas: Flood forecasting models
-- Visitar o projeto: https://sites.research.google/floods/
+- Visitar o projeto: https://sites.research.google/gr/floodforecasting/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/flood-hub.html
 
-Um site público com previsões de cheias de rios até sete dias antes, feito para regiões sem medidores, cobrindo oitenta países desde 2023.
+Um site público com previsões de cheias de rios até sete dias antes, útil até em regiões que não tinham dados, cobrindo mais de 150 países.
 
-**Onde entrou o humano:** Hidrólogos validaram o modelo global com dados locais, publicaram o método na Nature e fizeram parcerias com agências e a Cruz Vermelha para entregar os alertas.
+**Onde entrou o humano:** Pesquisadores do Google treinaram os modelos com dados públicos de clima, medidores de rios e imagens de satélite, publicaram o método na Nature e abriram dados a outros pesquisadores.
 
-**Por que não é slop:** Um aviso que dá para agir, em lugares que nunca tiveram um. O site mostra a incerteza e as previsões são checadas por pessoas que assinam embaixo.
+**Por que não é slop:** Um aviso público e gratuito que permite agir, inclusive em lugares que tinham poucos dados sobre cheias.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -208,9 +208,9 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Visitar o projeto: https://infiniteconversation.com
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/infinite-conversation.html
 
-Uma conversa infinita e sem repetição entre versões sintéticas de Werner Herzog e Slavoj Žižek, com um trecho novo adicionado todo dia.
+Uma conversa infinita e sem repetição entre versões sintéticas de Werner Herzog e Slavoj Žižek.
 
-**Onde entrou o humano:** Miceli escolheu as duas vozes, construiu o pipeline, apresentou o site como paródia e declara claramente que nada dito reflete a opinião dos dois.
+**Onde entrou o humano:** Miceli escolheu as duas vozes e construiu o pipeline como alerta sobre a facilidade de clonar uma voz. O site diz que as opiniões expressas não representam ninguém.
 
 **Por que não é slop:** Uma obra sobre a plausibilidade do nonsense, feita antes da febre dos chatbots. Funciona porque o público já esperava que os dois fossem difíceis de acompanhar.
 
@@ -230,7 +230,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 Desenhe uma interface tosca numa lousa, aperte um botão, e um protótipo funcional aparece ao lado do rascunho, pronto para clicar.
 
-**Onde entrou o humano:** A equipe do tldraw transformou uma demo do engenheiro da Figma Sawyer Hood em produto em uma semana, abriu o código inicial e manteve a lousa como ferramenta de autoria.
+**Onde entrou o humano:** A equipe do tldraw transformou uma demo do engenheiro da Figma Sawyer Hood em produto em menos de duas semanas, abriu o código inicial e manteve a lousa como ferramenta de autoria.
 
 **Por que não é slop:** O desenho continuou sendo a interface. O modelo preenche o código, o humano fica com a caneta.
 
@@ -250,9 +250,9 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 O portfólio de uma designer UI/UX construído no Lovable: uma página única, escura e cinematográfica, com capítulos, tipografia em movimento, um objeto 3D em chamas no hero e brinquedinhos escondidos no texto.
 
-**Onde entrou o humano:** Matei, pintora de formação com quinze anos de artes visuais, desenhou cada seção e escreveu cada linha; o construtor de IA transformou a direção dela em código. A regra dela é que estratégia e gosto ficam com o humano, e a IA só comprime a execução.
+**Onde entrou o humano:** Matei tem mais de quinze anos de artes visuais e mestrado em uma universidade de artes da Romênia. Definiu o conceito, a história e as interações, e construiu o site com o Lovable.
 
-**Por que não é slop:** Nada aqui parece modelo pronto: a estrutura segue a história da designer, os estudos de caso são trabalhos reais do Behance com seus números, e o site está na vitrine curada Made with Lovable.
+**Por que não é slop:** Nada aqui parece modelo pronto: a estrutura segue a história da designer, os estudos de caso são trabalhos da própria designer, e o site está na vitrine Made with Lovable.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -268,7 +268,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Visitar o projeto: https://quickdraw.withgoogle.com
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/quick-draw.html
 
-Um jogo que pede que você rabisque um objeto em vinte segundos enquanto uma rede neural adivinha o que é, e que, de quebra, reuniu o maior conjunto de rabiscos do mundo.
+Um jogo que pede que você rabisque um objeto em vinte segundos enquanto uma rede neural adivinha o que é, e que reuniu um conjunto aberto de 50 milhões de desenhos.
 
 **Onde entrou o humano:** A equipe desenhou o jogo, as palavras e a voz, e depois liberou abertamente os cinquenta milhões de desenhos, com ferramentas para explorá-los.
 
@@ -290,7 +290,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 Um jogo de palavras diário em que cada palpite recebe uma nota pela proximidade de significado com a palavra secreta, calculada por um modelo de embeddings.
 
-**Onde entrou o humano:** Turner o construiu em poucas horas na esteira do Wordle, escolheu o vocabulário e a pontuação e calibrou a dificuldade à mão; em meses, cerca de duzentas mil pessoas jogavam por dia.
+**Onde entrou o humano:** Turner construiu a primeira versão em cerca de duas horas, na esteira do Wordle, e testou com três amigos. Depois criou um botão de dica para aliviar a dificuldade.
 
 **Por que não é slop:** Um jogo que só existe por causa de um modelo de linguagem, e que o usa para uma coisa: um número. Nada gerado, nada para olhar, só o significado como mecânica.
 
@@ -324,14 +324,14 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Educação
 - Grau de IA: Dirigido por humano
 - Ferramentas: StyleGAN
-- Visitar o projeto: https://thispersondoesnotexist.com
+- Visitar o projeto: https://www.theverge.com/tldr/2019/2/15/18226005/ai-generated-fake-people-portraits-thispersondoesnotexist-stylegan
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/this-person-does-not-exist.html
 
-Uma única página que mostra um rosto fotorrealista novo a cada recarga, nenhum deles de uma pessoa real.
+Uma única página que mostra um rosto fotorrealista novo a cada recarga, nenhum deles de uma pessoa real. No fim de 2026 ela ainda funcionava, mas o domínio estava à venda.
 
-**Onde entrou o humano:** A contribuição de Wang é o enquadramento: um rosto, uma frase, nenhuma interface. Ele fez o público entender GANs em um segundo.
+**Onde entrou o humano:** A contribuição de Wang foi o enquadramento: um rosto por vez e nenhuma interface, o que deixou qualquer pessoa ver o que uma GAN podia fazer.
 
-**Por que não é slop:** O site é a demonstração de um risco, construído para torná-lo visível. Mínimo, honesto e ainda o melhor explicador de mídia sintética.
+**Por que não é slop:** A página tornou visível um risco novo e nunca fingiu que os rostos eram reais. O nome já dizia tudo.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -370,9 +370,9 @@ Apps, extensões, scripts, automações e projetos open source construídos com 
 - Visitar o projeto: https://github.com/storytold
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/artcraft.html
 
-Sete apps gratuitos e de código aberto escritos em Rust para substituir Photoshop, Premiere, Lightroom e o resto da suíte da Adobe, programados com IA em questão de dias.
+Apps gratuitos e de código aberto escritos em Rust, sete no lançamento e mais desde então, para substituir Photoshop, Premiere, Lightroom e o resto da suíte da Adobe, programados com IA em questão de dias.
 
-**Onde entrou o humano:** Um desenvolvedor com quinze anos de indústria escolheu o escopo, a linguagem e as licenças, dirigiu a geração app por app e publicou o resultado no GitHub como alfa inicial, sem telemetria.
+**Onde entrou o humano:** Um desenvolvedor com quinze anos de indústria escolheu o escopo, a linguagem e as licenças, dirigiu a geração app por app e publicou o resultado no GitHub como alfa inicial.
 
 **Por que não é slop:** Honesto sobre estar inacabado: os apps são rotulados como alfa, o código está aberto para qualquer um auditar e o projeto abriu um debate real sobre quanto vale um software escrito por IA.
 
@@ -386,14 +386,14 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Utilidade pública e acessibilidade
 - Grau de IA: Assistido por IA
 - Ferramentas: GPT-4 Vision
-- Visitar o projeto: https://www.bemyeyes.com
+- Visitar o projeto: https://www.bemyeyes.com/blog/introducing-be-my-ai/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/be-my-ai.html
 
 Pessoas cegas ou com baixa visão fotografam qualquer coisa e recebem uma descrição detalhada, com um voluntário humano a um toque de distância.
 
 **Onde entrou o humano:** Construído sobre uma rede de voluntários com uma década de vida. Usuários e especialistas em acessibilidade testaram o recurso por meses antes do lançamento, e a linha humana nunca saiu.
 
-**Por que não é slop:** A IA responde a uma necessidade real mais rápido que uma pessoa, e admite quando uma pessoa é necessária.
+**Por que não é slop:** A IA responde a uma necessidade real mais rápido que uma pessoa, e os voluntários continuam ali quando uma pessoa é necessária.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -410,7 +410,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 Um mensageiro que funciona sem internet, pulando entre celulares por Bluetooth, escrito pelo cofundador do Twitter em um fim de semana com um agente de programação.
 
-**Onde entrou o humano:** Dorsey escolheu o protocolo e o desenho sem servidor, publicou o código e, depois que pesquisadores acharam falhas de segurança, rotulou o app como não auditado até as correções.
+**Onde entrou o humano:** Dorsey escolheu o protocolo e o desenho sem servidor, publicou o código e, quando pesquisadores de segurança o questionaram, acrescentou o aviso de que o app não tinha passado por revisão externa.
 
 **Por que não é slop:** Incluído como marco do software escrito por agentes, falhas incluídas. A lição está no código aberto e na correção pública.
 
@@ -423,13 +423,13 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Categoria: Software e ferramentas
 - Finalidade: Comercial, Utilidade pública e acessibilidade
 - Grau de IA: Assistido por IA
-- Ferramentas: Vision model
+- Ferramentas: Vision models (OpenAI and Anthropic)
 - Visitar o projeto: https://www.calai.app
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/cal-ai.html
 
-Fotografe o prato e o app estima as calorias. Feito por dois jovens de dezoito anos, passou de cinco milhões de downloads em oito meses segundo os fundadores.
+Fotografe o prato e o app estima as calorias. Criado por dois amigos do ensino médio, passou de 15 milhões de downloads e foi comprado pela MyFitnessPal em 2026.
 
-**Onde entrou o humano:** Os fundadores escolheram um único caso de uso, desenharam o onboarding e a assinatura e lançaram de uma hacker house. Os números de receita são deles, não auditados.
+**Onde entrou o humano:** Os fundadores escolheram um único caso de uso e montaram uma equipe pequena em torno dele. Os números de receita vêm das empresas, não de auditoria.
 
 **Por que não é slop:** Incluído como o caso mais claro de um time minúsculo transformando um modelo em produto pelo qual as pessoas pagam. Os noventa por cento de precisão alegados são o ponto a questionar.
 
@@ -447,7 +447,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Visitar o projeto: https://www.myheritage.com/deep-nostalgia
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/deep-nostalgia.html
 
-Envie uma foto antiga da família e o rosto pisca, vira e sorri. Dezenas de milhões de antepassados foram animados nas primeiras semanas.
+Envie uma foto antiga da família e o rosto pisca, vira e sorri. A empresa contou 50 milhões de animações nos primeiros 18 dias.
 
 **Onde entrou o humano:** A empresa de genealogia limitou o recurso a fotos paradas, bloqueou a fala de propósito para evitar abuso de deepfakes e rotulou cada resultado como sintético.
 
@@ -469,7 +469,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 Um tutor que se recusa a dar a resposta: faz perguntas, dá dicas e checa o raciocínio do aluno em vez disso.
 
-**Onde entrou o humano:** Os professores da Khan Academy escreveram as regras pedagógicas, testaram em sala de aula e mantiveram tudo ligado ao currículo existente.
+**Onde entrou o humano:** A equipe da Khan Academy escreveu os prompts a partir de pesquisas sobre como bons tutores trabalham, fez um piloto com professores e alunos e ligou a ferramenta à própria biblioteca de conteúdo.
 
 **Por que não é slop:** Um chatbot desenhado em torno do que é bom ensino, não do que o modelo quer fazer. Contenção como recurso.
 
@@ -483,12 +483,12 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Ciência e saúde, Educação, Utilidade pública e acessibilidade
 - Grau de IA: Assistido por IA
 - Ferramentas: Spectrogram classifier
-- Visitar o projeto: https://merlin.allaboutbirds.org
+- Visitar o projeto: https://www.merlinbirds.org/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/merlin-sound-id.html
 
 Levante o celular e o app diz quais pássaros estão cantando ao seu redor, ao vivo, mesmo quando vários cantam ao mesmo tempo.
 
-**Onde entrou o humano:** Treinado com setecentas e cinquenta mil gravações rotuladas por observadores de aves, com os registros do eBird dizendo ao modelo quais espécies são plausíveis onde e quando.
+**Onde entrou o humano:** Treinado com setecentas e cinquenta mil gravações feitas por observadores de aves, com especialistas marcando quais aves cantam e os registros do eBird dizendo ao modelo quais espécies são plausíveis onde e quando.
 
 **Por que não é slop:** Uma ferramenta gratuita e científica que transforma escutar em aprender. Os dados vêm da comunidade e voltam para ela.
 
@@ -515,7 +515,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 ### Seek by iNaturalist (2018)
 
-- Por: iNaturalist (California Academy of Sciences & National Geographic)
+- Por: iNaturalist
 - País: Estados Unidos
 - Categoria: Software e ferramentas
 - Finalidade: Ciência e saúde, Educação
@@ -602,7 +602,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Também: Sites e web apps
 - Finalidade: Entretenimento
 - Grau de IA: Cocriado
-- Ferramentas: LLaMA
+- Ferramentas: Llama 2
 - Visitar o projeto: https://neal.fun/infinite-craft/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/infinite-craft.html
 
@@ -622,7 +622,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento, Ciência e saúde
 - Grau de IA: Dirigido por humano
 - Ferramentas: Oasis world model
-- Visitar o projeto: https://oasis.decart.ai
+- Visitar o projeto: https://decart.ai/publications/oasis-interactive-ai-video-game-model
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/oasis.html
 
 Um mundo jogável parecido com Minecraft sem motor de jogo: cada quadro é gerado por um modelo a partir do teclado e do mouse, em tempo real.
@@ -633,20 +633,20 @@ Um mundo jogável parecido com Minecraft sem motor de jogo: cada quadro é gerad
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
-### Suck Up! (2023)
+### Suck Up! (2024)
 
 - Por: Proxima
 - País: Estados Unidos
 - Categoria: Jogos e interativos
 - Finalidade: Entretenimento
 - Grau de IA: Cocriado
-- Ferramentas: LLM dialogue
+- Ferramentas: ChatGPT
 - Visitar o projeto: https://www.playsuckup.com
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/suck-up.html
 
 Você é um vampiro que precisa convencer as pessoas a deixá-lo entrar; cada vizinho é um personagem de modelo de linguagem que pode ser convencido ou ofendido.
 
-**Onde entrou o humano:** Personagens feitos à mão, direção de arte, voz e todo o game design são humanos; o modelo só improvisa as conversas.
+**Onde entrou o humano:** O estúdio criou a cidade, os personagens e as regras; o modelo improvisa as conversas.
 
 **Por que não é slop:** O diálogo aberto é o jogo inteiro, e a comédia vem do jogador, não do modelo.
 
@@ -655,18 +655,19 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 ### Whispers from the Star (2025)
 
 - Por: Anuttacon
-- País: China
+- País: Estados Unidos
 - Categoria: Jogos e interativos
 - Finalidade: Entretenimento
 - Grau de IA: Cocriado
-- Ferramentas: Custom LLM, Voice and video calls
+- Ferramentas: Real-time AI dialogue
+- Visitar o projeto: https://store.steampowered.com/app/3730100/Whispers_from_the_Star/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/whispers-from-the-star.html
 
-Você mantém viva uma astronauta chamada Stella em um planeta alienígena conversando com ela, por texto, voz ou videochamada. Não há missão; o que você diz é o jogo.
+Você mantinha viva uma astronauta chamada Stella em um planeta alienígena conversando com ela em tempo real. O estúdio encerrou o jogo em 24 de dezembro de 2026.
 
-**Onde entrou o humano:** O estúdio fundado pelo ex-chefe da miHoYo escreveu a personagem, o mundo e as regras de sobrevivência de Stella; o modelo improvisa dentro delas.
+**Onde entrou o humano:** O estúdio, criado por um dos fundadores da miHoYo, concebeu a personagem e o mundo de Stella e construiu a atuação junto com uma pessoa do elenco. O modelo improvisava as conversas.
 
-**Por que não é slop:** Um grande estúdio apostando um jogo inteiro na conversa. Críticos perguntaram se é mesmo um jogo, que é o tipo de pergunta que um experimento de verdade provoca.
+**Por que não é slop:** Um estúdio apostou um jogo inteiro na conversa e disse na página da loja onde a IA foi usada. O encerramento mostra o lado frágil dos jogos que vivem em um servidor.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -682,13 +683,14 @@ Curtas, clipes, animação, motion design e documentários dirigidos por pessoas
 - Finalidade: Entretenimento
 - Grau de IA: Dirigido por humano
 - Ferramentas: OpenAI Sora, After Effects
+- Visitar o projeto: https://www.fxguide.com/fxfeatured/actually-using-sora/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/air-head.html
 
 Um curta sobre um homem com um balão no lugar da cabeça, uma das primeiras peças narrativas feitas com Sora.
 
-**Onde entrou o humano:** O coletivo de Toronto escreveu a história, dirigiu as gerações e passou a maior parte do tempo editando, rotoscopando e compondo para esconder as inconsistências do modelo.
+**Onde entrou o humano:** O coletivo de Toronto escreveu a história, dirigiu as gerações e recorreu a edição, rotoscopia e composição para esconder as inconsistências do modelo.
 
-**Por que não é slop:** A premissa é construída em torno do que a ferramenta não faz bem: uma cabeça que deve parecer errada. O humor e o ritmo são inteiramente humanos.
+**Por que não é slop:** A premissa é construída em torno do que a ferramenta não faz bem: uma cabeça que deve parecer errada. O roteiro e a montagem são do próprio coletivo.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -699,12 +701,13 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Categoria: Vídeo e animação
 - Finalidade: Entretenimento
 - Grau de IA: Cocriado
-- Ferramentas: CLIP, VQGAN
+- Ferramentas: CLIP
+- Visitar o projeto: https://thenextweb.com/news/text-to-image-generator-creates-award-winning-ai-film-the-crow
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/the-crow.html
 
-Uma performance de dança filmada em estúdio e repintada quadro a quadro por um modelo de imagem guiado pelo prompt de um corvo.
+Um filme de dança já existente, Painted, repintado quadro a quadro por um modelo de imagem guiado pelo prompt de um corvo.
 
-**Onde entrou o humano:** Marshall escolheu a filmagem original, escreveu os prompts, calibrou a força do modelo e selecionou a sequência final; o movimento da dançarina sustenta a peça.
+**Onde entrou o humano:** Marshall escolheu o filme original, de Duncan McDowall e Dorotea Saykaly, e escreveu o prompt; o movimento da dança sustenta a peça.
 
 **Por que não é slop:** Um corpo real e uma coreografia real ancoram cada quadro. A IA adiciona uma camada pictórica, não substitui a performance.
 
@@ -718,14 +721,14 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Educação, Cultura e preservação
 - Grau de IA: Dirigido por humano
 - Ferramentas: Deepfake (GAN)
-- Visitar o projeto: https://thedali.org
+- Visitar o projeto: https://thedali.org/press-room/dali-lives-museum-brings-artists-back-to-life-with-ai/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/dali-lives.html
 
 Visitantes do Museu Dalí, na Flórida, são recebidos por um Salvador Dalí em tamanho real que fala da própria vida e tira uma selfie com eles.
 
-**Onde entrou o humano:** Horas de arquivo foram curadas, um ator fez o corpo e os curadores do museu escreveram e checaram cada frase que Dalí diz.
+**Onde entrou o humano:** A equipe trabalhou com mais de 6 mil quadros de arquivo, um ator fez o corpo e outro a voz, e as falas partem de entrevistas e cartas do próprio Dalí.
 
-**Por que não é slop:** Um deepfake usado às claras, com o espólio do artista, para ensinar. A tecnologia serve ao museu, não o contrário.
+**Por que não é slop:** Um deepfake usado às claras, com permissão da Fundação Dalí, para ensinar. A tecnologia serve ao museu, não o contrário.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -737,13 +740,14 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento
 - Grau de IA: Assistido por IA
 - Ferramentas: Generative video (Eyeline Studios)
+- Visitar o projeto: https://www.ibc.org/artificial-intelligence/news/netflix-embraces-generative-ai-for-argentine-tv-series/22053
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/el-eternauta.html
 
 A primeira produção original da Netflix com IA generativa na imagem final: o desabamento de um prédio em Buenos Aires que o orçamento da série não cobriria do jeito tradicional.
 
-**Onde entrou o humano:** A equipe criativa argentina dirigiu a sequência com o grupo interno de efeitos da Netflix; o resto da série foi filmado e finalizado de forma convencional.
+**Onde entrou o humano:** A equipe criativa argentina dirigiu a sequência com o grupo interno de efeitos da Netflix.
 
-**Por que não é slop:** Incluído como marco, com o debate trabalhista que abriu. Um plano, revelado pela própria empresa, em uma série que ninguém confundiu com slop.
+**Por que não é slop:** Incluído como marco, com o debate trabalhista que abriu. Uma sequência, revelada pela própria empresa, em uma série que ninguém confundiu com slop.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -755,11 +759,12 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento
 - Grau de IA: Dirigido por humano
 - Ferramentas: DALL·E 2, D-ID
+- Visitar o projeto: https://www.technologyreview.com/2023/06/01/1073858/surreal-ai-generative-video-changing-film/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/the-frost.html
 
 Um filme de ficção científica de doze minutos em que cada plano começou como imagem do DALL·E 2, depois animada.
 
-**Onde entrou o humano:** Roteiro escrito, um diretor escolhendo entre milhares de quadros e um editor dando aos personagens rígidos um ritmo proposital e estranho.
+**Onde entrou o humano:** Pessoas da Waymark escreveram o roteiro e dirigiram o filme, escolheram as imagens plano a plano e animaram os rostos parados com outra ferramenta.
 
 **Por que não é slop:** Em vez de esconder o artificial, o filme o usa como textura de um mundo congelado. A limitação vira estilo.
 
@@ -774,11 +779,12 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento
 - Grau de IA: Assistido por IA
 - Ferramentas: Deepfake (Deep Voodoo)
+- Visitar o projeto: https://www.nbcnews.com/pop-culture/pop-culture-news/kendrick-lamar-uses-deepfakes-morph-ye-will-smith-new-music-video-rcna27907
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/heart-part-5.html
 
-Um clipe em plano único em que o rosto de Kendrick Lamar se transforma em O.J. Simpson, Kanye West, Will Smith, Kobe Bryant e Nipsey Hussle conforme os versos mudam de perspectiva.
+Um clipe em que o rosto de Kendrick Lamar se transforma em O.J. Simpson, Kanye West, Will Smith, Jussie Smollett, Kobe Bryant e Nipsey Hussle conforme os versos mudam de perspectiva.
 
-**Onde entrou o humano:** Lamar interpretou cada verso diante da câmera; o estúdio de deepfake fundado pelos criadores de South Park aplicou os rostos; o verso final, escrito do ponto de vista de Nipsey Hussle, decide quem aparece quando.
+**Onde entrou o humano:** Lamar interpretou cada verso diante da câmera; o estúdio de deepfake fundado pelos criadores de South Park aplicou os rostos; o verso final é escrito do ponto de vista de Nipsey Hussle.
 
 **Por que não é slop:** Deepfakes usados como recurso narrativo pelo próprio artista, às claras. A técnica serve à letra sobre identidade, não o contrário.
 
@@ -791,12 +797,13 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Categoria: Vídeo e animação
 - Finalidade: Comercial
 - Grau de IA: Dirigido por humano
-- Ferramentas: Google Veo 3, Gemini
+- Ferramentas: Google Veo 3, Gemini, ChatGPT
+- Visitar o projeto: https://www.npr.org/2025/06/23/nx-s1-5432712/ai-video-ad-kalshi-advertising-nba-finals
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/kalshi-nba-finals.html
 
 Um comercial de trinta segundos deliberadamente caótico, gerado com Veo 3 por cerca de dois mil dólares de prompts, exibido durante as finais da NBA de 2025.
 
-**Onde entrou o humano:** Um cineasta escreveu o roteiro, transformou em lista de planos, rodou de trezentas a quatrocentas gerações para obter quinze clipes aproveitáveis e montou à mão.
+**Onde entrou o humano:** Um cineasta partiu de ideias e diálogos do cliente, desenvolveu o roteiro e a lista de planos com Gemini e ChatGPT, rodou de trezentas a quatrocentas gerações para obter quinze clipes aproveitáveis e montou à mão.
 
 **Por que não é slop:** O anúncio abraça a estranheza da ferramenta em vez de escondê-la, e o autor publicou o processo inteiro. Um marco de custo, não um modelo de gosto.
 
@@ -812,7 +819,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Visitar o projeto: https://www.youtube.com/watch?v=aASk4c9IzvM
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/a-lucky-greyhound.html
 
-Um curta de dois minutos contado inteiramente pelos olhos de um galgo: nasce numa ninhada, é posto para correr, é descartado e por fim escolhido por uma família. Cada plano começou como um vídeo de celular gravado na casa do diretor; o filme foi feito em parceria com o Google Flow.
+Um curta de dois minutos contado inteiramente pelos olhos de um galgo: nasce numa ninhada, é explorado em corridas, é descartado e por fim escolhido por uma família. Cada plano começou como um vídeo de celular gravado na casa do diretor; o filme foi feito em parceria com o Google Flow.
 
 **Onde entrou o humano:** Collado gravou os 64 planos com um iPhone na altura de um cachorro, usando objetos da casa como substitutos: um varal de roupas no lugar do canil, uma meia sobre uma lanterna no lugar do focinho, o próprio Jack Russell do diretor no lugar dos outros cães. O Gemini Omni transformou cada vídeo no plano final, guiado por uma imagem de referência para cada personagem e lugar recorrente.
 
@@ -828,12 +835,12 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Ativismo e causas
 - Grau de IA: Assistido por IA
 - Ferramentas: Synthesia
-- Visitar o projeto: https://malariamustdie.com
+- Visitar o projeto: https://www.synthesia.io/case-studies/malaria-no-more
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/malaria-must-die.html
 
-Um vídeo de campanha em que os lábios de David Beckham são sincronizados em nove idiomas para que vozes de sobreviventes falem através dele.
+Um vídeo de campanha em que os lábios de David Beckham são sincronizados em nove idiomas para que vozes de sobreviventes e médicos falem através dele.
 
-**Onde entrou o humano:** Sobreviventes reais gravaram as mensagens; Beckham gravou em câmera; a campanha divulgou a técnica no lançamento.
+**Onde entrou o humano:** Sobreviventes e médicos deram as vozes e Beckham gravou em câmera. A empresa que fez a sincronia labial descreve a técnica em seu próprio estudo de caso.
 
 **Por que não é slop:** Mídia sintética usada para passar o microfone, não para colocar palavras na boca de alguém.
 
@@ -875,25 +882,6 @@ O trailer de um curta de animação passado nas terras agrícolas abandonadas do
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
-### Top Gun: Maverick, Val Kilmer's voice (2022)
-
-- Por: Sonantic & Val Kilmer
-- País: Estados Unidos
-- Categoria: Vídeo e animação
-- Também: Música e áudio
-- Finalidade: Entretenimento
-- Grau de IA: Assistido por IA
-- Ferramentas: Sonantic voice model
-- Curated AI: https://curatedai.biblioverse.org/pt/projeto/top-gun-maverick-voice.html
-
-Val Kilmer, que perdeu a voz de fala para um câncer de garganta, voltou como Iceman com uma versão sintética da própria voz construída a partir de gravações antigas.
-
-**Onde entrou o humano:** Kilmer e a família trabalharam com a empresa no modelo, e a cena foi escrita para que a maior parte da conversa aconteça por escrito, com a voz usada em poucas falas.
-
-**Por que não é slop:** Um clone de voz feito com o ator, para o ator. A contenção no uso é o que o mantém comovente.
-
-_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
-
 ### Unfinished Votes (2020)
 
 - Por: Change the Ref & McCann Health
@@ -901,15 +889,15 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Categoria: Vídeo e animação
 - Finalidade: Ativismo e causas
 - Grau de IA: Dirigido por humano
-- Ferramentas: Deepfake (face and voice)
-- Visitar o projeto: https://changetheref.org
+- Ferramentas: Deepfake (face)
+- Visitar o projeto: https://changetheref.org/unfinished-votes/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/unfinished-votes.html
 
 Joaquin Oliver, morto no massacre de Parkland, aparece em um vídeo pedindo que jovens votem por reforma das armas, feito com os pais dele.
 
-**Onde entrou o humano:** Os pais escreveram a mensagem, aprovaram cada quadro e escolheram deixar explícita a natureza sintética do vídeo.
+**Onde entrou o humano:** Os pais forneceram as fotos e participaram da campanha. Um ator gravou a mensagem, e a IA aplicou o rosto de Joaquin sobre o do ator.
 
-**Por que não é slop:** O caso ético mais difícil do catálogo, incluído porque consentimento, autoria e propósito foram tratados às claras.
+**Por que não é slop:** O caso ético mais difícil do catálogo, incluído porque o consentimento da família e o propósito foram tratados às claras.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -944,7 +932,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 Um curto épico de estrada: quando uma criatura enorme surge em Nova York, uma mulher fugindo do luto a segue pelos Estados Unidos. Feito no programa Flow Sessions do Google, estreou no cinema Metrograph, em Nova York, em julho de 2026.
 
-**Onde entrou o humano:** Cada um dos cerca de 70 planos começou com um quadro inicial composto por Slamowitz, a partir de referências de personagem, estilo e enquadramento e de lugares reais encontrados no Google Earth e no Google Maps; só depois o Gemini Omni o animou. Ele montava uma versão bruta todo dia e só gerava o que a montagem pedia.
+**Onde entrou o humano:** Quase todos os cerca de 70 planos começaram com um quadro inicial que Slamowitz construiu no Nano Banana, a partir de referências de personagem, estilo e enquadramento e de lugares reais encontrados no Google Earth e no Google Maps; só depois o Gemini Omni os animou. Ele montava uma versão bruta todo dia e só gerava o que a montagem pedia.
 
 **Por que não é slop:** O filme é inteiramente gerado, mas nada nele fica por conta do acaso: o quadro é travado antes de qualquer movimento, então a corredora e a criatura se mantêm consistentes em cerca de 15 lugares e por um país inteiro.
 
@@ -962,12 +950,12 @@ Músicas, podcasts, sound design, voz e restauração em que a IA serviu ao ouvi
 - Finalidade: Ativismo e causas
 - Grau de IA: Dirigido por humano
 - Ferramentas: Magenta
-- Visitar o projeto: https://losttapesofthe27club.com
+- Visitar o projeto: https://www.rollingstone.com/music/music-features/nirvana-kurt-cobain-ai-song-1146444/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/lost-tapes-27-club.html
 
 Músicas novas no estilo de Nirvana, Amy Winehouse, Jimi Hendrix e The Doors, geradas para falar de saúde mental na indústria da música.
 
-**Onde entrou o humano:** Músicos selecionaram os fragmentos aproveitáveis entre centenas de saídas, arranjaram e tocaram, e vocalistas humanos cantaram as músicas.
+**Onde entrou o humano:** A equipe procurou trechos aproveitáveis em páginas de letras e melodias geradas, uma casa de áudio arranjou as partes, em boa parte em MIDI, e cantores de bandas tributo gravaram os vocais.
 
 **Por que não é slop:** A imitação é o argumento: esses artistas deveriam estar vivos para escrever as próprias músicas. A campanha é sobre a ausência, não sobre o resultado.
 
@@ -1000,7 +988,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento
 - Grau de IA: Cocriado
 - Ferramentas: Spawn (custom neural network)
-- Visitar o projeto: https://www.hollyherndon.com
+- Visitar o projeto: https://herndondryhurst.studio
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/proto.html
 
 Um álbum gravado com Spawn, uma rede neural que Herndon treinou com a própria voz e com um coro de colaboradores.
@@ -1019,6 +1007,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Utilidade pública e acessibilidade, Ativismo e causas
 - Grau de IA: Assistido por IA
 - Ferramentas: ElevenLabs voice clone
+- Visitar o projeto: https://www.npr.org/2024/07/25/nx-s1-5051720/jennifer-wexton-ai-speech-progressive-supranuclear-palsy
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/wexton-voice.html
 
 Uma deputada que perdeu a fala para uma doença neurológica discursou na Câmara dos Representantes dos Estados Unidos com um clone da própria voz, construído a partir de gravações anteriores ao diagnóstico.
@@ -1026,6 +1015,25 @@ Uma deputada que perdeu a fala para uma doença neurológica discursou na Câmar
 **Onde entrou o humano:** O gabinete de Wexton forneceu mais de uma hora de discursos antigos, ela aprovou o modelo e escreveu as palavras; o clone apenas as lê.
 
 **Por que não é slop:** Clonagem de voz como acessibilidade, usada pela dona da voz, na sala mais pública do país.
+
+_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
+
+### Val Kilmer's voice (2021)
+
+- Por: Sonantic & Val Kilmer
+- País: Reino Unido
+- Categoria: Música e áudio
+- Finalidade: Pessoal e memória
+- Grau de IA: Assistido por IA
+- Ferramentas: Sonantic voice model
+- Visitar o projeto: https://fortune.com/2022/05/27/how-does-val-kilmer-speak-in-top-gun-maverick-sonantic-artificial-intelligence/
+- Curated AI: https://curatedai.biblioverse.org/pt/projeto/val-kilmer-voice.html
+
+Val Kilmer perdeu a voz de fala depois de um câncer de garganta. Em 2021 a empresa Sonantic trabalhou com ele em uma versão sintética, modelada a partir de gravações antigas.
+
+**Onde entrou o humano:** Kilmer participou do projeto e apresentou a voz ele mesmo em um vídeo. A imprensa noticiou o uso em Top Gun: Maverick, mas a Paramount disse à Fortune que não houve IA no filme.
+
+**Por que não é slop:** Um clone de voz feito com o dono da voz, e para ele.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -1046,9 +1054,9 @@ Ilustração, quadrinhos, concept art, fotografia e séries de imagens com mão 
 
 Fotos de Boston, Londres e outras cidades renderizadas como se tivessem sofrido a guerra na Síria, para tornar próximo um sofrimento distante.
 
-**Onde entrou o humano:** Pesquisadores escolheram as imagens de origem com a UNICEF e testaram se as fotos transformadas de fato aumentavam a empatia antes de publicar.
+**Onde entrou o humano:** Pesquisadores do MIT e do escritório de inovação da UNICEF formularam a pergunta e usaram as imagens simuladas em um experimento controlado com 3 mil participantes.
 
-**Por que não é slop:** Geração de imagem com um objetivo medido e um resultado medido. As fotos existem para mover pessoas em direção a uma causa, e foram testadas para isso.
+**Por que não é slop:** Geração de imagem com um objetivo declarado e um experimento para testá-lo. As fotos existem para mover pessoas em direção a uma causa.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -1060,11 +1068,12 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento
 - Grau de IA: Dirigido por humano
 - Ferramentas: Midjourney, Photoshop, Gigapixel
+- Visitar o projeto: https://www.copyright.gov/rulings-filings/review-board/docs/Theatre-Dopera-Spatial.pdf
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/theatre-dopera-spatial.html
 
 A imagem feita no Midjourney que ganhou o primeiro lugar na categoria de arte digital da Feira Estadual do Colorado e começou o debate sobre IA em concursos de arte.
 
-**Onde entrou o humano:** Allen relata mais de 900 iterações de prompt, seleção entre centenas de saídas, retoques no Photoshop e ampliação antes da impressão em tela.
+**Onde entrou o humano:** Allen disse ao escritório de direitos autorais dos EUA que fez pelo menos 624 prompts e revisões até a primeira versão, depois corrigiu falhas no Photoshop e ampliou a imagem antes de imprimir em tela.
 
 **Por que não é slop:** Incluído como marco, não como modelo. Mostra quanta iteração há por trás de um único quadro, e quão pouco a lei reconhece isso.
 
@@ -1078,13 +1087,14 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento
 - Grau de IA: Dirigido por humano
 - Ferramentas: Midjourney
+- Visitar o projeto: https://www.copyright.gov/docs/zarya-of-the-dawn.pdf
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/zarya-of-the-dawn.html
 
-Uma graphic novel curta cujas imagens foram geradas com Midjourney e cujo texto, diagramação e história foram escritos pela autora.
+Uma graphic novel curta cujas imagens foram geradas com Midjourney e cujo texto, diagramação e história são de Kashtanova.
 
 **Onde entrou o humano:** Kashtanova escreveu a história, escolheu e organizou centenas de imagens e as editou em quadros. O escritório de direitos autorais dos EUA protegeu o texto e a composição, não as imagens.
 
-**Por que não é slop:** O caso que traçou a linha entre material gerado e obra autoral. A HQ é legível, pessoal e clara sobre como foi feita.
+**Por que não é slop:** O caso que traçou a linha entre material gerado e obra autoral. A capa cita o Midjourney, mas o primeiro pedido de registro não informou o uso, e essa omissão faz parte da história.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -1100,6 +1110,7 @@ Identidades, cartazes, tipografia, embalagem e design editorial que usaram IA co
 - Finalidade: Comercial
 - Grau de IA: Dirigido por humano
 - Ferramentas: DALL·E 2
+- Visitar o projeto: https://www.creativebloq.com/news/heinz-ai-draw-ketchup
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/heinz-ai-ketchup.html
 
 A Heinz pediu a um modelo de imagem que desenhasse ketchup em todos os estilos possíveis, e quase todos os resultados voltaram com o formato da garrafa Heinz.
@@ -1119,11 +1130,12 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Cultura e preservação, Educação
 - Grau de IA: Dirigido por humano
 - Ferramentas: Deep learning, 3D printing
+- Visitar o projeto: https://news.microsoft.com/europe/features/next-rembrandt/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/next-rembrandt.html
 
 Um novo 'Rembrandt' calculado a partir de 346 pinturas e impresso em 3D para reproduzir o relevo das pinceladas.
 
-**Onde entrou o humano:** Historiadores da arte escolheram o tema, a pose e a luz; cientistas de dados construíram o modelo; uma equipe imprimiu treze camadas de tinta para imitar a superfície.
+**Onde entrou o humano:** Cientistas de dados, engenheiros e historiadores da arte trabalharam por 18 meses. A análise das pinturas apontou o tema, e a equipe imprimiu treze camadas de tinta para imitar a superfície.
 
 **Por que não é slop:** Um estudo precoce e cuidadoso do estilo de um mestre, apresentado como pesquisa, com o museu na sala.
 
@@ -1177,15 +1189,16 @@ Livros, zines, newsletters, jornalismo, roteiros e poesia coescritos e editados 
 - País: Canadá
 - Categoria: Escrita e publicação
 - Finalidade: Entretenimento
-- Grau de IA: Cocriado
+- Grau de IA: Dirigido por humano
 - Ferramentas: ChatGPT, Sudowrite, Cohere
+- Visitar o projeto: https://www.pushkin.fm/news/pushkin-industries-and-stephen-marche-team-up-for-groundbreaking-ai-crafted-meta-mystery
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/death-of-an-author.html
 
 Uma novela de mistério escrita com três modelos de linguagem, publicada pela Pushkin Industries com o processo às claras.
 
 **Onde entrou o humano:** Marche escreveu o enredo, os prompts e a edição final, e afirma que cerca de 95% das palavras são geradas pela máquina sob sua direção.
 
-**Por que não é slop:** Uma novela sobre autoria de IA que é ela mesma um experimento de autoria de IA, com o nome e o método do autor na capa.
+**Por que não é slop:** Uma novela sobre autoria de IA que é ela mesma um experimento de autoria de IA, publicada sob pseudônimo e com o método explicado pelo autor.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -1197,11 +1210,12 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento
 - Grau de IA: Cocriado
 - Ferramentas: GPT-3
+- Visitar o projeto: https://curamagazine.com/digital/pharmako-ai/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/pharmako-ai.html
 
 O primeiro livro coescrito com o GPT-3: um diálogo sobre ecologia, memória e consciência em que as duas vozes são impressas.
 
-**Onde entrou o humano:** Allado-McDowell escreveu metade de cada troca, escolheu o que manter e deu ao livro seu arco; o texto do modelo é composto de forma diferente e nunca editado.
+**Onde entrou o humano:** Allado-McDowell escreveu um dos lados do diálogo e manteve os textos na ordem em que foram feitos. O texto do modelo usa outra tipografia e recebeu só pequenas correções de ortografia, gramática e formatação.
 
 **Por que não é slop:** Transparente por desenho. O leitor sempre sabe quem fala, e o livro é sobre essa fronteira.
 
@@ -1209,19 +1223,20 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 
 ### Sympathy Tower Tokyo (2024)
 
-- Por: Rie Kudan
+- Por: Rie Qudan
 - País: Japão
 - Categoria: Escrita e publicação
 - Finalidade: Entretenimento
 - Grau de IA: Assistido por IA
 - Ferramentas: ChatGPT
+- Visitar o projeto: https://www.nippon.com/en/articles/-/15393
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/sympathy-tower-tokyo.html
 
 O romance que ganhou o Prêmio Akutagawa, no Japão, depois do qual a autora disse que cerca de cinco por cento do texto foi tirado literalmente do ChatGPT.
 
-**Onde entrou o humano:** Kudan escreveu um livro sobre uma sociedade que se apoia na IA e usou as respostas do modelo como a voz dessa sociedade; o júri chamou o romance de praticamente impecável.
+**Onde entrou o humano:** Qudan escreveu um livro sobre uma sociedade que se apoia na IA e usou o texto do modelo só nas respostas de um chatbot da história; o júri chamou o romance de praticamente impecável.
 
-**Por que não é slop:** O texto da máquina está no livro porque o livro é sobre a máquina. Revelado pela autora na cerimônia, não descoberto depois.
+**Por que não é slop:** O texto da máquina está no livro porque o livro é sobre a máquina. A autora revelou o uso em uma entrevista coletiva e depois disse que os cinco por cento eram um palpite.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -1281,9 +1296,9 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Visitar o projeto: https://pelosanimais.biblioverse.org
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/guia-de-argumentacao.html
 
-Um curso gratuito em 151 capítulos sobre como argumentar pelos animais, construído a partir de uma série de doze volumes de ética e gerado como site estático.
+Um guia gratuito com mais de 300 argumentos sobre como argumentar pelos animais, construído a partir de uma série de ética em doze volumes e gerado como site estático.
 
-**Onde entrou o humano:** Cada capítulo foi revisado contra as fontes, afirmação por afirmação; analogias foram checadas e visões dissidentes nomeadas.
+**Onde entrou o humano:** Cada argumento foi revisado contra as fontes, afirmação por afirmação; analogias foram checadas e visões dissidentes nomeadas.
 
 **Por que não é slop:** A IA organizou e rascunhou; uma pessoa verificou. O site declara suas fontes e seu processo de revisão.
 
@@ -1304,11 +1319,11 @@ Visualizações, datasets, resultados científicos e mapas que só existem por c
 - Visitar o projeto: https://alphafold.ebi.ac.uk
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/alphafold-db.html
 
-Estruturas 3D previstas para mais de 200 milhões de proteínas, gratuitas para qualquer pessoa, cobrindo quase todo organismo com genoma sequenciado.
+Estruturas 3D previstas para mais de 200 milhões de proteínas, gratuitas para qualquer pessoa, cobrindo quase todas as proteínas catalogadas pela ciência.
 
 **Onde entrou o humano:** Décadas de estruturas experimentais treinaram o modelo; o EMBL-EBI cura, hospeda e rotula cada previsão com seu grau de confiança.
 
-**Por que não é slop:** Cada resultado carrega uma medida honesta de incerteza. A saída de IA mais útil já publicada, e ela diz onde pode estar errada.
+**Por que não é slop:** Cada resultado carrega uma medida honesta de incerteza. O banco de dados diz onde pode estar errado.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -1324,11 +1339,12 @@ Modelagem 3D, arquitetura, moda, mobiliário e objetos físicos projetados com I
 - Finalidade: Comercial
 - Grau de IA: Cocriado
 - Ferramentas: Autodesk generative design
+- Visitar o projeto: https://www.designboom.com/design/philippe-starck-ai-chair-kartell-interview-11-10-2020/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/ai-chair.html
 
-Uma cadeira desenhada pedindo a um software generativo que sustente um corpo com o mínimo de material, depois editada por um designer até parecer uma cadeira.
+Uma cadeira que nasceu de uma pergunta de Philippe Starck a um software generativo: como um corpo pode descansar com o mínimo de material?
 
-**Onde entrou o humano:** Starck definiu as restrições e rejeitou rodadas de propostas; os engenheiros da Kartell a tornaram moldável em termoplástico reciclado.
+**Onde entrou o humano:** Starck definiu o pedido, os pesquisadores da Autodesk fizeram da moldagem por injeção uma restrição do software pela primeira vez, e a Kartell produziu a cadeira em material 100% reciclado.
 
 **Por que não é slop:** Um produto real nas lojas, com um diálogo visível entre a lógica do algoritmo e o gosto de um designer.
 
@@ -1366,6 +1382,7 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Finalidade: Entretenimento
 - Grau de IA: Dirigido por humano
 - Ferramentas: LSTM (Benjamin)
+- Visitar o projeto: https://arstechnica.com/gaming/2021/05/an-ai-wrote-this-movie-and-its-strangely-moving/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/sunspring.html
 
 Um filme de nove minutos cujo roteiro foi escrito inteiramente por uma rede neural recorrente e interpretado ao pé da letra por atores humanos.
@@ -1383,13 +1400,13 @@ _Entrada semente: escrita a partir de fontes públicas e aguardando revisão edi
 - Categoria: Arte e experimental
 - Finalidade: Entretenimento, Cultura e preservação
 - Grau de IA: Cocriado
-- Ferramentas: Custom GAN, StyleGAN
-- Visitar o projeto: https://refikanadol.com
+- Ferramentas: StyleGAN2 ADA
+- Visitar o projeto: https://refikanadol.com/works/unsupervised/
 - Curated AI: https://curatedai.biblioverse.org/pt/projeto/unsupervised.html
 
-Uma pintura em movimento do tamanho de uma parede no MoMA, gerada a partir do acervo do próprio museu e reagindo à luz, ao som e ao movimento no saguão.
+Uma pintura em movimento do tamanho de uma parede, exibida no MoMA em 2022 e 2023, gerada a partir do acervo do próprio museu e reagindo à luz, ao som, ao movimento e ao clima.
 
-**Onde entrou o humano:** O estúdio de Anadol curou o dataset com o museu, construiu o pipeline e compôs o ritmo e a paleta da obra ao longo de meses de iteração.
+**Onde entrou o humano:** O estúdio de Anadol treinou o modelo com 138.151 registros do acervo do museu e construiu a instalação que transformou o resultado em imagem e som.
 
 **Por que não é slop:** Uma obra de IA sobre o arquivo com que foi treinada, exibida pela instituição dona do arquivo. Os dados têm rosto.
 
