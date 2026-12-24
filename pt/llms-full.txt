@@ -36,7 +36,7 @@ A IA está democratizando a produção técnica e criativa: ilustração, ediç�
 
 ### O que entra
 
-Um projeto precisa ser útil, mostrar um jeito inovador de usar IA e ter passado por curadoria e revisão humana, em vez de ter sido apenas gerado e publicado. Importa o resultado e importa o processo. Uma entrada que não consegue dizer onde entrou o humano não entra.
+Um projeto precisa ser útil, mostrar um jeito inovador de usar IA e ter passado por curadoria e revisão humana, em vez de ter sido apenas gerado e publicado. Importa o resultado e importa o processo. Uma entrada que não consegue dizer onde entrou o humano não entra. Algumas entradas são projetos da própria BiblioVerse, feitos por quem mantém este catálogo; a linha de crédito de cada uma diz isso.
 
 ### O que fica de fora
 
@@ -193,26 +193,6 @@ Um site público com previsões de cheias de rios até sete dias antes, útil at
 **Onde entrou o humano:** Pesquisadores do Google treinaram os modelos com dados públicos de clima, medidores de rios e imagens de satélite, publicaram o método na Nature e abriram dados a outros pesquisadores.
 
 **Por que não é slop:** Um aviso público e gratuito que permite agir, inclusive em lugares que tinham poucos dados sobre cheias.
-
-_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
-
-### The Infinite Conversation (2022)
-
-- Por: Giacomo Miceli
-- País: Itália
-- Categoria: Sites e web apps
-- Também: Arte e experimental
-- Finalidade: Entretenimento
-- Grau de IA: Dirigido por humano
-- Ferramentas: Language model, Voice synthesis
-- Visitar o projeto: https://infiniteconversation.com
-- Curated AI: https://curatedai.biblioverse.org/pt/projeto/infinite-conversation.html
-
-Uma conversa infinita e sem repetição entre versões sintéticas de Werner Herzog e Slavoj Žižek.
-
-**Onde entrou o humano:** Miceli escolheu as duas vozes e construiu o pipeline como alerta sobre a facilidade de clonar uma voz. O site diz que as opiniões expressas não representam ninguém.
-
-**Por que não é slop:** Uma obra sobre a plausibilidade do nonsense, feita antes da febre dos chatbots. Funciona porque o público já esperava que os dois fossem difíceis de acompanhar.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -431,7 +411,7 @@ Fotografe o prato e o app estima as calorias. Criado por dois amigos do ensino m
 
 **Onde entrou o humano:** Os fundadores escolheram um único caso de uso e montaram uma equipe pequena em torno dele. Os números de receita vêm das empresas, não de auditoria.
 
-**Por que não é slop:** Incluído como o caso mais claro de um time minúsculo transformando um modelo em produto pelo qual as pessoas pagam. Os noventa por cento de precisão alegados são o ponto a questionar.
+**Por que não é slop:** Incluído como o caso mais claro de um time minúsculo transformando um modelo em produto pelo qual as pessoas pagam. Os noventa por cento de precisão alegados são o ponto a questionar. Em abril de 2026 a Apple tirou o app da loja por pouco tempo por causa do desenho da cobrança, e ele voltou depois de mudanças.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 
@@ -1138,24 +1118,6 @@ Um novo 'Rembrandt' calculado a partir de 346 pinturas e impresso em 3D para rep
 **Onde entrou o humano:** Cientistas de dados, engenheiros e historiadores da arte trabalharam por 18 meses. A análise das pinturas apontou o tema, e a equipe imprimiu treze camadas de tinta para imitar a superfície.
 
 **Por que não é slop:** Um estudo precoce e cuidadoso do estilo de um mestre, apresentado como pesquisa, com o museu na sala.
-
-_Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
-
-### Nutella Unica (2017)
-
-- Por: Ogilvy Italia & Ferrero
-- País: Itália
-- Categoria: Design gráfico e identidade
-- Finalidade: Comercial
-- Grau de IA: Dirigido por humano
-- Ferramentas: Generative algorithm
-- Curated AI: https://curatedai.biblioverse.org/pt/projeto/nutella-unica.html
-
-Sete milhões de potes, cada um com um rótulo único gerado a partir de padrões e paletas desenhados pela agência.
-
-**Onde entrou o humano:** Designers desenharam o vocabulário gráfico e as regras; o algoritmo só combinou. Cada pote ainda parece Nutella.
-
-**Por que não é slop:** Design generativo a serviço de um sistema de marca. Variedade sem perder identidade, que é onde a maioria do design com IA falha.
 
 _Entrada semente: escrita a partir de fontes públicas e aguardando revisão editorial._
 

@@ -8,6 +8,8 @@ Motivos:
   bloquear modelos), nao projetos feitos com ajuda de IA.
 - craiyon, elf-tech, graphcast, te-hiku: o projeto e o proprio modelo ou ferramenta de IA,
   nao uma obra feita com ela.
+- nutella-unica (2026-12-24): as fontes falam em algoritmo, nenhuma em IA.
+- infinite-conversation (2026-12-24): vozes clonadas; o FAQ do site diz que nenhum dos dois deu consentimento explicito.
 """
 from projects import p
 
@@ -74,4 +76,22 @@ OUT = [
       "The opposite of scraping. A model that exists to keep a language alive, owned by the people who speak it.",
       "O oposto da raspagem. Um modelo que existe para manter uma língua viva, de propriedade das pessoas que a falam.",
       url="https://tehiku.nz", country="New Zealand"),
+
+    p("nutella-unica", "Nutella Unica", 2017, "Ogilvy Italia & Ferrero", "design", ["commercial"], "directed", ["Generative algorithm"],
+      "Seven million jars, each with a unique label generated from a set of patterns and palettes designed by the agency.",
+      "Sete milhões de potes, cada um com um rótulo único gerado a partir de padrões e paletas desenhados pela agência.",
+      "Designers drew the graphic vocabulary and the rules; the algorithm only combined them. Every jar still looks like Nutella.",
+      "Designers desenharam o vocabulário gráfico e as regras; o algoritmo só combinou. Cada pote ainda parece Nutella.",
+      "Generative design in service of a brand system. Variety without losing identity, which is what most AI design fails at.",
+      "Design generativo a serviço de um sistema de marca. Variedade sem perder identidade, que é onde a maioria do design com IA falha.",
+      country="Italy"),
+
+    p("infinite-conversation", "The Infinite Conversation", 2022, "Giacomo Miceli", "websites", ["entertainment"], "directed", ["Language model", "Voice synthesis"],
+      "An endless, never-repeating conversation between synthetic versions of Werner Herzog and Slavoj Žižek.",
+      "Uma conversa infinita e sem repetição entre versões sintéticas de Werner Herzog e Slavoj Žižek.",
+      "Miceli chose the two voices and built the pipeline as a warning about how easy it is to clone a voice. The site says the opinions expressed represent no one, and that neither man gave explicit consent.",
+      "Miceli escolheu as duas vozes e construiu o pipeline como alerta sobre a facilidade de clonar uma voz. O site diz que as opiniões expressas não representam ninguém e que nenhum dos dois deu consentimento explícito.",
+      "A piece about the plausibility of nonsense, made before the chatbot boom. It works because the audience already expected both men to be hard to follow.",
+      "Uma obra sobre a plausibilidade do nonsense, feita antes da febre dos chatbots. Funciona porque o público já esperava que os dois fossem difíceis de acompanhar.",
+      url="https://infiniteconversation.com", country="Italy", also=["art"]),
 ]

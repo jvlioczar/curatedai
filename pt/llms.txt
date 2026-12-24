@@ -42,7 +42,6 @@ Três graus de IA:
 - [The Global Studio](https://curatedai.biblioverse.org/pt/projeto/the-global-studio.html): 2026, The Global Studio. Assistido por IA. Vagas, esportes, licitações e eventos ao vivo do mundo inteiro em um só mapa e globo, cada um com link direto para a fonte original.
 - [GOATs](https://curatedai.biblioverse.org/pt/projeto/goats.html): 2026, Julio Cesar Prava / BiblioVerse. Cocriado. Quem é o maior atleta de todos os tempos em cada esporte? GOATs, lendas, estrelas e promessas de mais de 300 modalidades, cada uma com fontes e nível de checagem.
 - [Google Flood Hub](https://curatedai.biblioverse.org/pt/projeto/flood-hub.html): 2022, Google Research. Assistido por IA. Um site público com previsões de cheias de rios até sete dias antes, útil até em regiões que não tinham dados, cobrindo mais de 150 países.
-- [The Infinite Conversation](https://curatedai.biblioverse.org/pt/projeto/infinite-conversation.html): 2022, Giacomo Miceli. Dirigido por humano. Uma conversa infinita e sem repetição entre versões sintéticas de Werner Herzog e Slavoj Žižek.
 - [Make Real](https://curatedai.biblioverse.org/pt/projeto/make-real.html): 2023, tldraw. Cocriado. Desenhe uma interface tosca numa lousa, aperte um botão, e um protótipo funcional aparece ao lado do rascunho, pronto para clicar.
 - [Mihaela Matei, portfolio](https://curatedai.biblioverse.org/pt/projeto/mihaela-matei.html): 2026, Mihaela Matei. Cocriado. O portfólio de uma designer UI/UX construído no Lovable: uma página única, escura e cinematográfica, com capítulos, tipografia em movimento, um objeto 3D em chamas no hero e brinquedinhos escondidos no texto.
 - [Quick, Draw!](https://curatedai.biblioverse.org/pt/projeto/quick-draw.html): 2016, Google Creative Lab. Cocriado. Um jogo que pede que você rabisque um objeto em vinte segundos enquanto uma rede neural adivinha o que é, e que reuniu um conjunto aberto de 50 milhões de desenhos.
@@ -108,7 +107,6 @@ Três graus de IA:
 
 - [Heinz A.I. Ketchup](https://curatedai.biblioverse.org/pt/projeto/heinz-ai-ketchup.html): 2022, Rethink for Kraft Heinz. Dirigido por humano. A Heinz pediu a um modelo de imagem que desenhasse ketchup em todos os estilos possíveis, e quase todos os resultados voltaram com o formato da garrafa Heinz.
 - [The Next Rembrandt](https://curatedai.biblioverse.org/pt/projeto/next-rembrandt.html): 2016, ING, Microsoft, J. Walter Thompson, TU Delft, Mauritshuis. Dirigido por humano. Um novo 'Rembrandt' calculado a partir de 346 pinturas e impresso em 3D para reproduzir o relevo das pinceladas.
-- [Nutella Unica](https://curatedai.biblioverse.org/pt/projeto/nutella-unica.html): 2017, Ogilvy Italia & Ferrero. Dirigido por humano. Sete milhões de potes, cada um com um rótulo único gerado a partir de padrões e paletas desenhados pela agência.
 - [Pedigree Adoptable](https://curatedai.biblioverse.org/pt/projeto/pedigree-adoptable.html): 2024, Colenso BBDO & Nexus Studios for Pedigree. Assistido por IA. Um modelo transforma fotos amadoras de abrigos em retratos de estúdio, e cada anúncio da Pedigree vira um anúncio de um cão real esperando em um abrigo próximo.
 
 ## Escrita e publicação

@@ -36,7 +36,7 @@ AI is democratising technical and creative work: illustration, editing, graphic 
 
 ### What gets in
 
-A project needs to be useful, to show an innovative way of using AI, and to have been curated and reviewed by a human rather than generated and published. We care about the result and about the process. An entry that cannot say where the human came in does not get in.
+A project needs to be useful, to show an innovative way of using AI, and to have been curated and reviewed by a human rather than generated and published. We care about the result and about the process. An entry that cannot say where the human came in does not get in. Some entries are BiblioVerse's own projects, made by the same people who keep this catalogue; the credit line on each one says so.
 
 ### What stays out
 
@@ -193,26 +193,6 @@ A public site with river flood forecasts up to seven days ahead, useful even in 
 **Where the human came in:** Google's researchers trained the models on public weather data, river gauges and satellite images, published the method in Nature and opened data to other researchers.
 
 **Why it is not slop:** A free public warning people can act on, including in places that had little flood data before.
-
-_Seed entry: written from public sources and awaiting editorial review._
-
-### The Infinite Conversation (2022)
-
-- By: Giacomo Miceli
-- Country: Italy
-- Category: Websites & web apps
-- Also: Art & experimental
-- Purpose: Entertainment
-- Degree of AI: Human-directed
-- Tools: Language model, Voice synthesis
-- Visit the project: https://infiniteconversation.com
-- Curated AI: https://curatedai.biblioverse.org/project/infinite-conversation.html
-
-An endless, never-repeating conversation between synthetic versions of Werner Herzog and Slavoj Žižek.
-
-**Where the human came in:** Miceli chose the two voices and built the pipeline as a warning about how easy it is to clone a voice. The site says the opinions expressed represent no one.
-
-**Why it is not slop:** A piece about the plausibility of nonsense, made before the chatbot boom. It works because the audience already expected both men to be hard to follow.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -431,7 +411,7 @@ Photograph your plate and the app estimates its calories. Started by two high-sc
 
 **Where the human came in:** The founders chose a single use case and built a small team around it. The revenue figures come from the companies, not from an audit.
 
-**Why it is not slop:** Included as the clearest case of a tiny team turning a model into a product people pay for. The claimed ninety percent accuracy is the thing to question.
+**Why it is not slop:** Included as the clearest case of a tiny team turning a model into a product people pay for. The claimed ninety percent accuracy is the thing to question. In April 2026 Apple briefly pulled the app over its billing design, and it returned after changes.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1138,24 +1118,6 @@ A new 'Rembrandt' portrait computed from 346 paintings and printed in 3D to repr
 **Where the human came in:** Data scientists, engineers and art historians worked for 18 months. Analysis of the paintings pointed to the subject, and the team printed thirteen layers of ink to match the surface.
 
 **Why it is not slop:** An early and careful study of a master's style, framed as research, with the museum in the room.
-
-_Seed entry: written from public sources and awaiting editorial review._
-
-### Nutella Unica (2017)
-
-- By: Ogilvy Italia & Ferrero
-- Country: Italy
-- Category: Graphic design & branding
-- Purpose: Commercial
-- Degree of AI: Human-directed
-- Tools: Generative algorithm
-- Curated AI: https://curatedai.biblioverse.org/project/nutella-unica.html
-
-Seven million jars, each with a unique label generated from a set of patterns and palettes designed by the agency.
-
-**Where the human came in:** Designers drew the graphic vocabulary and the rules; the algorithm only combined them. Every jar still looks like Nutella.
-
-**Why it is not slop:** Generative design in service of a brand system. Variety without losing identity, which is what most AI design fails at.
 
 _Seed entry: written from public sources and awaiting editorial review._
 

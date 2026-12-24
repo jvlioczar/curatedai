@@ -42,7 +42,6 @@ Three degrees of AI:
 - [The Global Studio](https://curatedai.biblioverse.org/project/the-global-studio.html): 2026, The Global Studio. AI-assisted. Open jobs, sports, tenders and live events from around the world on a single map and globe, each with a direct link to the original source.
 - [GOATs](https://curatedai.biblioverse.org/project/goats.html): 2026, Julio Cesar Prava / BiblioVerse. Co-created. Who is the greatest athlete of all time in each sport? GOATs, legends, stars and prospects across more than 300 disciplines, each with sources and a verification level.
 - [Google Flood Hub](https://curatedai.biblioverse.org/project/flood-hub.html): 2022, Google Research. AI-assisted. A public site with river flood forecasts up to seven days ahead, useful even in regions that lacked data, covering more than 150 countries.
-- [The Infinite Conversation](https://curatedai.biblioverse.org/project/infinite-conversation.html): 2022, Giacomo Miceli. Human-directed. An endless, never-repeating conversation between synthetic versions of Werner Herzog and Slavoj Žižek.
 - [Make Real](https://curatedai.biblioverse.org/project/make-real.html): 2023, tldraw. Co-created. Draw a rough interface on a whiteboard, press one button, and a working prototype appears next to your sketch, ready to click.
 - [Mihaela Matei, portfolio](https://curatedai.biblioverse.org/project/mihaela-matei.html): 2026, Mihaela Matei. Co-created. A UI/UX designer's portfolio built on Lovable: a dark, cinematic single page with chapters, kinetic type, a flaming 3D object in the hero and small toys hidden in the text.
 - [Quick, Draw!](https://curatedai.biblioverse.org/project/quick-draw.html): 2016, Google Creative Lab. Co-created. A game that asks you to doodle an object in twenty seconds while a neural network guesses what it is, which gathered an open dataset of 50 million drawings.
@@ -108,7 +107,6 @@ Three degrees of AI:
 
 - [Heinz A.I. Ketchup](https://curatedai.biblioverse.org/project/heinz-ai-ketchup.html): 2022, Rethink for Kraft Heinz. Human-directed. Heinz asked an image model to draw ketchup in every style it could think of, and almost every result came back shaped like a Heinz bottle.
 - [The Next Rembrandt](https://curatedai.biblioverse.org/project/next-rembrandt.html): 2016, ING, Microsoft, J. Walter Thompson, TU Delft, Mauritshuis. Human-directed. A new 'Rembrandt' portrait computed from 346 paintings and printed in 3D to reproduce the brushstroke relief.
-- [Nutella Unica](https://curatedai.biblioverse.org/project/nutella-unica.html): 2017, Ogilvy Italia & Ferrero. Human-directed. Seven million jars, each with a unique label generated from a set of patterns and palettes designed by the agency.
 - [Pedigree Adoptable](https://curatedai.biblioverse.org/project/pedigree-adoptable.html): 2024, Colenso BBDO & Nexus Studios for Pedigree. AI-assisted. A model turns amateur shelter photos into studio-quality portraits, so every Pedigree ad becomes an ad for a real dog waiting in a shelter nearby.
 
 ## Writing & publishing
