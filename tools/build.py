@@ -1,12 +1,12 @@
 """Gera todo o site: EN na raiz, PT em /pt/. Rode: python tools/build.py"""
-import json, os, re, sys, html, datetime, hashlib
+import json, os, re, sys, html, datetime, hashlib, io
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from categories import CATEGORIES, PURPOSES, DEGREES, BY_CAT, BY_PURPOSE, BY_DEGREE
 from projects import PROJECTS, BY_ID
-from content import UI, CONTACT, COUNTRIES_PT
+from content import UI, CONTACT, COUNTRIES_PT, TOOLS_PT, META
 
 SITE = "https://curatedai.biblioverse.org"
 MOVED = {"top-gun-maverick-voice": "val-kilmer-voice"}  # id antigo: id novo
@@ -15,7 +15,10 @@ CF_SNIPPET = f'''<!-- Cloudflare Web Analytics --><script defer src='https://sta
 BUILT = datetime.date.today().isoformat()
 import rcssmin, rjsmin
 LENIS = "https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"
-FONTS = "https://fonts.googleapis.com/css2?family=Ojuju:wght@300;800&family=Tilt+Warp&display=swap"
+LENIS_SRI = "sha384-tKsJDT6PlUI0pSBt9/sBKJluKgA19/a6mBrDsZaXotLB4ZYfMGM6xt6/WgGpYhTm"
+DATES_FILE = os.path.join(HERE, "dates.json")  # data da última mudança de conteúdo de cada página
+DATES = json.load(open(DATES_FILE, encoding="utf8")) if os.path.exists(DATES_FILE) else {}
+MAX_DESC, MAX_TITLE = 160, 60
 
 for x in PROJECTS:
     assert x["cat"] in BY_CAT, x["id"]
@@ -53,6 +56,30 @@ def e(s):
     return html.escape(str(s), quote=True)
 
 
+def tools(x, lang):
+    return [TOOLS_PT.get(v, v) if lang == "pt" else v for v in x["tools"]]
+
+
+def changed(url, *parts):
+    """Data da última mudança: só vira hoje quando o texto da página muda."""
+    h = hashlib.sha256("\n".join(parts).encode()).hexdigest()[:16]
+    if DATES.get(url, {}).get("hash") != h:
+        DATES[url] = {"hash": h, "date": BUILT}
+    return DATES[url]["date"]
+
+
+def meta_desc(x, lang):
+    """Descrição para buscadores: frases inteiras do resumo e de onde entrou o humano, até MAX_DESC caracteres."""
+    if lang in META.get(x["id"], {}):
+        return META[x["id"]][lang]
+    out = ""
+    for s in re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-Ý0-9"“])', x["summary"][lang]) + re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-Ý0-9"“])', x["human"][lang])[:1]:
+        if len((out + " " + s).strip()) > MAX_DESC:
+            break
+        out = (out + " " + s).strip()
+    return out
+
+
 def variant(pid):
     return int(hashlib.md5(pid.encode()).hexdigest(), 16) % 4
 
@@ -79,7 +106,7 @@ class Site:
         self.lang, self.t, self.p = lang, UI[lang], PATHS[lang]
 
     def href(self, depth, rel):
-        return "../" * depth + rel
+        return ("../" * depth or "./") if rel == "index.html" else "../" * depth + rel
 
     def proj_href(self, depth, x):
         return self.href(depth, f"{self.p['proj']}/{x['id']}.html")
@@ -129,13 +156,13 @@ class Site:
         other_href = other_href.replace("index.html", "")
         og = f"{SITE}/{og}" if og else f"{SITE}/og-image{'-en' if lang == 'en' else ''}.png"
         home_url = SITE + "/" + prefix
-        n = len(PROJECTS)
+        assert 0 < len(desc) <= MAX_DESC, (canonical, len(desc))
         page = {"@type": ptype or "WebPage", "@id": canonical + "#page", "name": title, "headline": title, "description": desc, "url": canonical, "image": og,
                 "primaryImageOfPage": {"@type": "ImageObject", "url": og, "width": 1200, "height": 630},
-                "inLanguage": t["html"], "dateModified": BUILT, "isPartOf": {"@id": home_url + "#website"},
-                "author": {"@type": "Person", "name": "Julio Cesar Prava"}, "publisher": {"@id": ORG_ID}}
+                "inLanguage": t["html"], "dateModified": changed(canonical, title, desc, body), "isPartOf": {"@id": home_url + "#website"},
+                "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}}
         graph = [page,
-                 {"@type": "WebSite", "@id": home_url + "#website", "name": t["site"], "url": home_url, "inLanguage": t["html"], "description": t["homeDesc"].format(n=n), "publisher": {"@id": ORG_ID}},
+                 {"@type": "WebSite", "@id": home_url + "#website", "name": t["site"], "url": home_url, "inLanguage": t["html"], "description": t["homeDesc"], "publisher": {"@id": ORG_ID}},
                  {"@type": "Organization", "@id": ORG_ID, "name": "BiblioVerse", "url": "https://biblioverse.org"}]
         if main:
             page["mainEntity"] = {"@id": main["@id"]}
@@ -161,7 +188,7 @@ class Site:
 <script>document.documentElement.classList.add("js")</script>
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(desc)}">
-<meta name="author" content="Julio Cesar Prava">
+<meta name="author" content="BiblioVerse">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="{canonical}">
 <link rel="alternate" hreflang="pt-BR" href="{pt_url}">
@@ -191,31 +218,30 @@ class Site:
 <link rel="manifest" href="{assets}site.webmanifest">
 <link rel="alternate" type="text/markdown" href="{SITE}/{prefix}llms.txt" title="llms.txt">
 <script type="application/ld+json">{ld}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="{FONTS}" rel="stylesheet">
+<link rel="preload" href="{assets}assets/fonts/ojuju-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{assets}assets/fonts/tilt-warp.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{assets}assets/style.min.css">
-<script src="{LENIS}" defer></script>
+<script src="{LENIS}" integrity="{LENIS_SRI}" crossorigin="anonymous" defer></script>
 <script src="{assets}assets/app.min.js" defer></script>
 <script src="https://biblioverse.org/superbar.js" defer></script>
 </head>
 <body class="{'home' if home else 'inner'}">
 <script>try{{if(localStorage.getItem("rail")==="min")document.documentElement.classList.add("rail-min")}}catch(e){{}}</script>
-<nav id="bvbar" class="bvbar" data-current="curatedai" aria-label="BiblioVerse" style="position:relative;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <a class="skip" href="#main">{e(t['skip'])}</a>
+<nav id="bvbar" class="bvbar" data-current="curatedai" aria-label="BiblioVerse" style="position:relative;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <div class="wipe" id="wipe" aria-hidden="true"><i class="w-top"></i><i class="w-bot"></i></div>
 <div class="cursor" id="cursor" aria-hidden="true"><span class="tr"></span><span class="tr"></span><span class="tr"></span><span class="tr"></span><span class="tr"></span><span class="tr"></span><i class="cur-dot"><b></b></i></div>
 <header class="top"><a class="logo" href="{self.href(depth, self.p['home'])}"><span class="logo-a">C<i>urated</i></span><span class="logo-b">.AI</span></a>
 <div class="top-right"><a class="lang" href="{other_href}" hreflang="{other_lang}" lang="{other_lang}">{t['switch']}</a>
 <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="rail"><span>{e(t['menu'])}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></header>
-<a class="lang lang-desk" href="{other_href}" hreflang="{other_lang}" lang="{other_lang}" data-cursor="small">{t['switch']}</a>
+<nav aria-label="{e(t['langNav'])}"><a class="lang lang-desk" href="{other_href}" hreflang="{other_lang}" lang="{other_lang}" data-cursor="small">{t['switch']}</a></nav>
 {self.rail(depth, cur_cat)}
 <div class="scrim" id="scrim" aria-hidden="true"></div>
-<main id="main" class="main">
+<main id="main" class="main" tabindex="-1">
 {crumb_html}
 {body}
 </main>
-<footer class="foot main-col"><div class="foot-in"><p>{e(t['footer'])}</p><p><a href="{self.href(depth, self.p['about'])}">{e(t['about_link'])}</a> · <a href="{self.href(depth, self.p['about'])}#privacy">{e(t['privacy_link'])}</a> · <a href="https://biblioverse.org">BiblioVerse</a> · © {BUILT[:4]} Julio Cesar Prava</p></div></footer>
+<footer class="foot main-col"><div class="foot-in"><p>{e(t['footer'])}</p><p><a href="{self.href(depth, self.p['about'])}">{e(t['about_link'])}</a> · <a href="{self.href(depth, self.p['about'])}#privacy">{e(t['privacy_link'])}</a> · <a href="https://biblioverse.org">BiblioVerse</a> · © {BUILT[:4]} BiblioVerse</p></div></footer>
 {CF_SNIPPET}
 </body>
 </html>
@@ -234,8 +260,8 @@ class Site:
         cats = "".join(
             f'<a class="cat-tile" href="{self.cat_href(0, c)}" style="--h:{c["hue"]}" data-cursor="view"><span class="cat-n">{i + 1:02d}</span><h3>{e(c[lang])}</h3><p>{e(c["desc"][lang])}</p><span class="cat-count">{e(count_label(t, len(IN_CAT[c["id"]])))}</span></a>'
             for i, c in enumerate(CATEGORIES))
-        chips_p = "".join(f'<button type="button" class="fchip" data-f="purpose" data-v="{q["id"]}">{e(q[lang])}</button>' for q in PURPOSES)
-        chips_d = "".join(f'<button type="button" class="fchip" data-f="degree" data-v="{d["id"]}">{e(d[lang])}</button>' for d in DEGREES)
+        chips_p = "".join(f'<button type="button" class="fchip" data-f="purpose" data-v="{q["id"]}" aria-pressed="false">{e(q[lang])}</button>' for q in PURPOSES)
+        chips_d = "".join(f'<button type="button" class="fchip" data-f="degree" data-v="{d["id"]}" aria-pressed="false">{e(d[lang])}</button>' for d in DEGREES)
         allcards = "".join(self.card(x, 0) for x in ORDER)
         crit = "".join(f'<li class="crit"><span class="crit-n">0{i + 1}</span><h3>{e(h)}</h3><p>{e(b)}</p></li>' for i, (h, b) in enumerate(t["criteriaItems"]))
         degs = "".join(f'<li class="deg"><h3>{e(d[lang])}</h3><p>{e(d["desc"][lang])}</p></li>' for d in DEGREES)
@@ -256,9 +282,10 @@ class Site:
 <section class="sec" id="all">
 <div class="sec-head reveal"><h2>{e(t['allProjects'])}</h2><p>{e(t['allLead'])}</p></div>
 <div class="filters" id="filters">
-<div class="fgroup"><span class="flabel">{e(t['filterPurpose'])}</span>{chips_p}</div>
-<div class="fgroup"><span class="flabel">{e(t['filterDegree'])}</span>{chips_d}</div>
+<div class="fgroup" role="group" aria-label="{e(t['filterPurpose'])}"><span class="flabel">{e(t['filterPurpose'])}</span>{chips_p}</div>
+<div class="fgroup" role="group" aria-label="{e(t['filterDegree'])}"><span class="flabel">{e(t['filterDegree'])}</span>{chips_d}</div>
 <button type="button" class="fclear" id="fclear" hidden>{e(t['clear'])}</button>
+<p class="fcount" id="fcount" role="status" data-one="{e(t['projectIn'])}" data-many="{e(t['projectsIn'])}"></p>
 </div>
 <div class="grid" id="allgrid">{allcards}</div>
 <p class="empty" id="fempty" hidden>{e(t['empty'])}</p>
@@ -271,14 +298,14 @@ class Site:
 <ul class="deg-list">{degs}</ul>
 </section>
 <section class="sec submit reveal">
-<h2>{e(t['submit'])}</h2><p>{e(t['submitText'])}</p><a class="btn pri" href="{CONTACT}" data-cursor="small">{e(t['submitCta'])}</a>
+<h2>{e(t['submit'])}</h2><p>{e(t['submitText'])}</p><a class="btn pri" href="{CONTACT}" target="_blank" rel="noopener" data-cursor="small">{e(t['submitCta'])}<span class="sr-only"> ({e(t['newTab'])})</span></a>
 </section>
 """
         hu = self.canon("index.html")
         degrees = {"@type": "DefinedTermSet", "@id": hu + "#degrees", "name": t["degrees"], "description": t["degreesLead"],
                    "hasDefinedTerm": [{"@type": "DefinedTerm", "@id": f"{hu}#degree-{d['id']}", "name": d[lang], "description": d["desc"][lang], "termCode": d["id"], "inDefinedTermSet": {"@id": hu + "#degrees"}} for d in DEGREES]}
         slop = {"@type": "DefinedTerm", "@id": hu + "#slop", "name": "Slop", "description": t["slopText"]}
-        self.write("index.html", "index.html", 0, t["homeTitle"], t["homeDesc"].format(n=n), body, home=True, ptype="CollectionPage",
+        self.write("index.html", "index.html", 0, t["homeTitle"], t["homeDesc"], body, home=True, ptype="CollectionPage",
                    main=item_list(self, hu + "#projects", t["allProjects"], ORDER), extra=[degrees, slop], mentions=[hu + "#degrees", hu + "#slop"])
 
     def category(self, c):
@@ -314,12 +341,12 @@ class Site:
         also = ", ".join(BY_CAT[a][lang] for a in x["also"])
         country = COUNTRIES_PT.get(x["country"], x["country"]) if lang == "pt" else x["country"]
         meta = [(t["by"], x["by"]), (t["year"], x["year"]), (t["country"], country), (t["category"], c[lang]),
-                (t["also"], also), (t["purposes"], purposes), (t["degree"], d[lang]), (t["tools"], ", ".join(x["tools"]))]
+                (t["also"], also), (t["purposes"], purposes), (t["degree"], d[lang]), (t["tools"], ", ".join(tools(x, lang)))]
         dl = "".join(f'<div class="m"><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in meta if v)
         related = [r for r in IN_CAT[x["cat"]] if r["id"] != x["id"]][:3]
         rel_html = "".join(self.card(r, 1) for r in related)
         visit = f'<a class="btn pri" href="{e(x["url"])}" target="_blank" rel="noopener" data-cursor="small">{e(t["visit"])} <span aria-hidden="true">↗</span><span class="sr-only"> ({e(t["newTab"])})</span></a>' if x["url"] else ""
-        seed = f'<p class="seed">{e(t["seedNote"])}</p>' if x["status"] == "seed" else ""
+        seed = f'<p class="seed">{e((t["seedNoteOwn"] if "BiblioVerse" in str(x["by"]) else t["seedNote"]))}</p>' if x["status"] == "seed" else ""
         body = f"""
 <article class="project">
 <header class="page-hero" style="--h:{c['hue']}">
@@ -344,16 +371,18 @@ class Site:
         other = f"{PATHS['pt' if lang == 'en' else 'en']['proj']}/{x['id']}.html"
         home_url = SITE + ("/pt/" if lang == "pt" else "/")
         crumbs = [(t["nav"]["home"], home_url), (c[lang], f"{SITE}/{'pt/' if lang == 'pt' else ''}{self.p['cat']}/{c['id']}.html"), (x["title"], f"{SITE}/{'pt/' if lang == 'pt' else ''}{rel}")]
-        desc = f"{x['summary'][lang]} {t['human']}: {x['human'][lang]}"
+        title = f"{x['title']} · {c[lang]}"
+        if len(f"{title} · {t['site']}") > MAX_TITLE:
+            title = x["title"]
         work = {"@type": "CreativeWork", "@id": self.canon(rel) + "#work", "name": x["title"], "description": x["summary"][lang], "dateCreated": str(x["year"]), "creditText": x["by"],
                 "genre": c[lang], "mainEntityOfPage": {"@id": self.canon(rel) + "#page"},
                 "keywords": [{"@type": "DefinedTerm", "@id": f"{home_url}#degree-{d['id']}", "name": d[lang], "description": d["desc"][lang]}]
-                            + [BY_PURPOSE[q][lang] for q in x["purposes"]] + list(x["tools"])}
+                            + [BY_PURPOSE[q][lang] for q in x["purposes"]] + tools(x, lang)}
         if x["country"]:
             work["countryOfOrigin"] = {"@type": "Country", "name": country}
         if x["url"]:
             work["url"] = x["url"]
-        self.write(rel, other, 1, f"{x['title']} · {c[lang]}", desc[:300], body, cur_cat=c["id"], crumbs=crumbs, og=f"og/{x['id']}-{lang}.png", ptype="ItemPage", main=work)
+        self.write(rel, other, 1, title, meta_desc(x, lang), body, cur_cat=c["id"], crumbs=crumbs, og=f"og/{x['id']}-{lang}.png", ptype="ItemPage", main=work)
 
     def about(self):
         t = self.t
@@ -365,8 +394,8 @@ class Site:
 <p class="hero-lead reveal">{e(t['tagline'])}</p>
 </section>
 <div class="about">{secs}
-<section class="about-sec reveal" id="privacy"><h2>{e(t['privacyTitle'])}</h2><p>{e(t['privacy'])}</p>{t['privacyCF']}</section>
-<p class="reveal"><a class="btn pri" href="{CONTACT}" data-cursor="small">{e(t['submitCta'])}</a></p>
+<section class="about-sec reveal" id="privacy"><h2>{e(t['privacyTitle'])}</h2><p>{e(t['privacy'])}</p>{t['privacyThird']}{t['privacyCF']}</section>
+<p class="reveal"><a class="btn pri" href="{CONTACT}" target="_blank" rel="noopener" data-cursor="small">{e(t['submitCta'])}<span class="sr-only"> ({e(t['newTab'])})</span></a></p>
 </div>
 """
         self.write(self.p["about"], PATHS["pt" if self.lang == "en" else "en"]["about"], 0, t["aboutTitle"], t["aboutDesc"], body, ptype="AboutPage")
@@ -442,6 +471,22 @@ def images():
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#121214"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="#ebebed" stroke-width="3"/><rect x="20" y="6" width="6" height="6" fill="#ef4b10"/></svg>\n')
 
 
+def fonts():
+    """Fontes do próprio site: recorte latino em woff2 a partir de tools/fonts. A licença (OFL) segue na tabela name."""
+    from fontTools import subset
+    out = os.path.join(ROOT, "assets", "fonts")
+    os.makedirs(out, exist_ok=True)
+    for src, dst in (("Ojuju-300.ttf", "ojuju-300.woff2"), ("Ojuju-800.ttf", "ojuju-800.woff2"), ("TiltWarp.ttf", "tilt-warp.woff2")):
+        op = subset.Options(flavor="woff2", layout_features=["*"], name_IDs=["*"], notdef_outline=True, recalc_timestamp=False)
+        f = subset.load_font(os.path.join(HERE, "fonts", src), op)
+        s = subset.Subsetter(op)
+        s.populate(unicodes=[*range(0x20, 0x180), *range(0x2010, 0x2027), 0x20AC, 0x2122, *range(0x2190, 0x2194), 0x2197, 0x2212, 0x2726])
+        s.subset(f)
+        buf = io.BytesIO()
+        subset.save_font(f, buf, op)
+        open(os.path.join(out, dst), "wb").write(buf.getvalue())
+
+
 def minify():
     css = open(os.path.join(ROOT, "assets", "style.css"), encoding="utf8").read()
     open(os.path.join(ROOT, "assets", "style.min.css"), "w", encoding="utf8", newline="\n").write(rcssmin.cssmin(css))
@@ -484,16 +529,17 @@ def llms():
                 country = COUNTRIES_PT.get(x["country"], x["country"]) if lang == "pt" else x["country"]
                 rows = [(t["by"], x["by"]), (t["country"], country), (t["category"], c[lang]), (t["also"], ", ".join(BY_CAT[a][lang] for a in x["also"])),
                         (t["purposes"], ", ".join(BY_PURPOSE[q][lang] for q in x["purposes"])), (t["degree"], BY_DEGREE[x["degree"]][lang]),
-                        (t["tools"], ", ".join(x["tools"])), (t["visit"], x["url"]), (t["site"], f"{base}{p['proj']}/{x['id']}.html")]
+                        (t["tools"], ", ".join(tools(x, lang))), (t["visit"], x["url"]), (t["site"], f"{base}{p['proj']}/{x['id']}.html")]
                 full += ["", f"### {x['title']} ({x['year']})", ""] + [f"- {k}: {v}" for k, v in rows if v]
                 full += ["", x["summary"][lang], "", f"**{t['human']}:** {x['human'][lang]}", "", f"**{t['notslop']}:** {x['notslop'][lang]}"]
                 if x["status"] == "seed":
-                    full += ["", f"_{t['seedNote']}_"]
+                    full += ["", '_' + (t["seedNoteOwn"] if "BiblioVerse" in str(x["by"]) else t["seedNote"]) + '_']
         for name, lines in (("llms.txt", idx), ("llms-full.txt", full)):
             open(os.path.join(ROOT, pre, name), "w", encoding="utf8", newline="\n").write("\n".join(lines) + "\n")
 
 
 def main():
+    fonts()
     minify()
     for lang in ("en", "pt"):
         s = Site(lang)
@@ -519,14 +565,15 @@ def main():
                 f'<!doctype html>\n<html lang="{"pt-BR" if pre else "en"}"><head><meta charset="utf-8"><title>Curated AI</title><meta name="robots" content="noindex"><link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0; url={new}.html"></head><body><a href="{new}.html">{to}</a></body></html>\n')
     t = UI["en"]
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf8", newline="\n").write(f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 · Curated AI</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link href="{FONTS}" rel="stylesheet"><link rel="stylesheet" href="/assets/style.min.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 · Curated AI</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.min.css"></head>
 <body class="inner"><main class="main nf"><section class="page-hero"><p class="eyebrow">404</p><h1 class="page-title"><span class="wi">{e(t['notFound'])}</span></h1><p class="hero-lead">{e(t['notFoundText'])} <span lang="pt-BR">{e(UI['pt']['notFoundText'])}</span></p><p><a class="btn pri" href="/">{e(t['notFoundCta'])}</a> <a class="btn" href="/pt/" lang="pt-BR">{e(UI['pt']['notFoundCta'])}</a></p></section></main>{CF_SNIPPET}</body></html>
 """)
     urls = []
     for lang in ("en", "pt"):
         p, pre = PATHS[lang], ("pt/" if lang == "pt" else "")
         urls += [f"{SITE}/{pre}", f"{SITE}/{pre}{p['about']}"] + [f"{SITE}/{pre}{p['cat']}/{c['id']}.html" for c in CATEGORIES] + [f"{SITE}/{pre}{p['proj']}/{x['id']}.html" for x in PROJECTS]
-    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'] + [f"<url><loc>{u}</loc><lastmod>{BUILT}</lastmod></url>" for u in urls] + ["</urlset>"]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'] + [f"<url><loc>{u}</loc><lastmod>{DATES[u]["date"]}</lastmod></url>" for u in urls] + ["</urlset>"]
+    json.dump({u: DATES[u] for u in sorted(urls)}, open(DATES_FILE, "w", encoding="utf8", newline="\n"), indent=1)
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf8", newline="\n").write("\n".join(sm) + "\n")
     open(os.path.join(ROOT, "robots.txt"), "w", newline="\n").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     json.dump({"name": "Curated AI", "short_name": "Curated AI", "start_url": "/", "display": "standalone", "background_color": "#ebebed", "theme_color": "#ebebed",

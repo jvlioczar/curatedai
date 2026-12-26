@@ -27,6 +27,8 @@
         ev.preventDefault();
         lenis.scrollTo(el, { offset: -80, duration: 1.4 });
         history.pushState(null, "", id);
+        if (!el.hasAttribute("tabindex")) el.setAttribute("tabindex", "-1");
+        el.focus({ preventScroll: true });
       });
     });
   }
@@ -173,7 +175,14 @@
   }
   if (btn) btn.addEventListener("click", function () { setRail(!rail.classList.contains("open")); });
   if (scrim) scrim.addEventListener("click", function () { setRail(false); });
-  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") setRail(false); });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key !== "Escape" || !rail || !rail.classList.contains("open")) return;
+    setRail(false);
+    if (btn) btn.focus();
+  });
+  document.addEventListener("focusin", function (ev) {   /* leaving the drawer with Tab closes it */
+    if (rail && rail.classList.contains("open") && !rail.contains(ev.target) && !ev.target.closest(".top")) setRail(false);
+  });
 
   /* ---------- sort (category pages) ---------- */
   var sortBox = document.getElementById("sort"), catGrid = document.getElementById("catgrid");
@@ -203,7 +212,7 @@
   if (filters && grid) {
     var active = { purpose: null, degree: null };
     var cards = Array.prototype.slice.call(grid.querySelectorAll(".card"));
-    var clear = document.getElementById("fclear"), empty = document.getElementById("fempty");
+    var clear = document.getElementById("fclear"), empty = document.getElementById("fempty"), count = document.getElementById("fcount");
     function apply() {
       var n = 0;
       cards.forEach(function (c) {
@@ -216,6 +225,10 @@
       var any = !!(active.purpose || active.degree);
       if (clear) clear.hidden = !any;
       if (empty) empty.hidden = n > 0;
+      if (count) count.textContent = any ? count.getAttribute(n === 1 ? "data-one" : "data-many").replace("{n}", n) : "";
+      var s = new URLSearchParams(location.search);
+      ["purpose", "degree"].forEach(function (k) { if (active[k]) s.set(k, active[k]); else s.delete(k); });
+      try { history.replaceState(null, "", location.pathname + (s.toString() ? "?" + s : "") + location.hash); } catch (e) {}
     }
     filters.addEventListener("click", function (ev) {
       var b = ev.target.closest(".fchip");
@@ -224,10 +237,11 @@
       active[f] = active[f] === v ? null : v;
       apply();
     });
-    if (clear) clear.addEventListener("click", function () { active = { purpose: null, degree: null }; apply(); });
+    if (clear) clear.addEventListener("click", function () { active = { purpose: null, degree: null }; apply(); filters.querySelector(".fchip").focus(); });
     var q = new URLSearchParams(location.search);
-    if (q.get("purpose")) active.purpose = q.get("purpose");
-    if (q.get("degree")) active.degree = q.get("degree");
+    ["purpose", "degree"].forEach(function (k) {
+      filters.querySelectorAll('.fchip[data-f="' + k + '"]').forEach(function (b) { if (b.getAttribute("data-v") === q.get(k)) active[k] = q.get(k); });
+    });
     if (active.purpose || active.degree) apply();
   }
 })();

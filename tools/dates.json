@@ -1,0 +1,618 @@
+{
+ "https://curatedai.biblioverse.org/": {
+  "hash": "80e49698a9a4c8b7",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/about.html": {
+  "hash": "f0c4d505a9d1a829",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/category/art.html": {
+  "hash": "af1f408eae1d31e2",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/data.html": {
+  "hash": "f78ead0d96477531",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/design.html": {
+  "hash": "1644738950e2cee8",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/education.html": {
+  "hash": "4ade146905c66762",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/games.html": {
+  "hash": "3f81094d69734a3f",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/category/illustration.html": {
+  "hash": "5ff8eeb001c174d0",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/music.html": {
+  "hash": "f30dedcc33045e42",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/physical.html": {
+  "hash": "5c5aededb3235b02",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/software.html": {
+  "hash": "9310c216fd5aa1e7",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/video.html": {
+  "hash": "316660fd62c4c515",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/category/websites.html": {
+  "hash": "55faa015efe19ced",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/category/writing.html": {
+  "hash": "5626f7feaf73f24b",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/a-lucky-greyhound.html": {
+  "hash": "0aca17104ed7a9c0",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/ai-chair.html": {
+  "hash": "41db958e6a0bf5b0",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/ai-dungeon.html": {
+  "hash": "d51c94d1b12cf72d",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/ai-history-timeline.html": {
+  "hash": "ae845f90f5824397",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/air-head.html": {
+  "hash": "e8d775d10237f666",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/alphafold-db.html": {
+  "hash": "3a0c47f29d24b5a3",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/artcraft.html": {
+  "hash": "e0f133049a132f14",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/australian-culture.html": {
+  "hash": "eeb1dbc710f534d0",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/be-my-ai.html": {
+  "hash": "316ab6244302b975",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/bitchat.html": {
+  "hash": "a86f3bab1f294a54",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/blob-opera.html": {
+  "hash": "01603cc033c48632",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/brazilian-culture.html": {
+  "hash": "341c03267073edc7",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/cal-ai.html": {
+  "hash": "ea42b5583dff4705",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/contexto.html": {
+  "hash": "1b49f728f1fde32f",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/dali-lives.html": {
+  "hash": "94f212bffde4e698",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/death-of-an-author.html": {
+  "hash": "dfd7cefc4ea4eec8",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/deep-empathy.html": {
+  "hash": "856db83aa23d01d1",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/deep-nostalgia.html": {
+  "hash": "378ab19d84d69ecd",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/edmond-de-belamy.html": {
+  "hash": "4cfe77e30d34f250",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/el-eternauta.html": {
+  "hash": "d2c278a53c8d8b18",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/flood-hub.html": {
+  "hash": "ff862ad719bd3c7d",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/fly-pieter.html": {
+  "hash": "e640b00333e1f940",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/goats.html": {
+  "hash": "c8181b8fef735835",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/guia-de-argumentacao.html": {
+  "hash": "ec66e9da6a2aae3a",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/heart-part-5.html": {
+  "hash": "c77c4ea4e0df8885",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/heinz-ai-ketchup.html": {
+  "hash": "3191bc135a38beb8",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/infinite-craft.html": {
+  "hash": "b414a015cdd7a60a",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/kalshi-nba-finals.html": {
+  "hash": "f4fe90b20355d7f5",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/khanmigo.html": {
+  "hash": "d52d67886ce26f8c",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/lost-tapes-27-club.html": {
+  "hash": "f5aefa8873a0ef45",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/make-real.html": {
+  "hash": "bbff51319339aa22",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/malaria-must-die.html": {
+  "hash": "c633865b7d407e05",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/merlin-sound-id.html": {
+  "hash": "c29a1899e8f8d7b9",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/mihaela-matei.html": {
+  "hash": "186741c0fcc4973c",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/next-rembrandt.html": {
+  "hash": "8e797403772eaf3f",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/nothin-beats-a-cheeseburger.html": {
+  "hash": "53c060c5482468ea",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/now-and-then.html": {
+  "hash": "ed374429a74593c3",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/oasis.html": {
+  "hash": "6f18981d21ece098",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/pedigree-adoptable.html": {
+  "hash": "b13c60b0249b6ea1",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/pharmako-ai.html": {
+  "hash": "f965dc53ccbf0ee8",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/proto.html": {
+  "hash": "a0b8f03c9271647e",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/quick-draw.html": {
+  "hash": "9474fc5c13b608ad",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/seeing-ai.html": {
+  "hash": "61eb7f232cba3475",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/seek-inaturalist.html": {
+  "hash": "6d90169d88900f0c",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/semantle.html": {
+  "hash": "11eac3503e95005d",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/starling.html": {
+  "hash": "9200926b9c73520a",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/suck-up.html": {
+  "hash": "369d0a0ecf304638",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/sunspring.html": {
+  "hash": "2ccb0d14d868262d",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/sympathy-tower-tokyo.html": {
+  "hash": "0653ece34647cf31",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/the-crow.html": {
+  "hash": "c5a20fe1a05de86d",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/the-frost.html": {
+  "hash": "d3daf956acb44f52",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/the-way-of-code.html": {
+  "hash": "78bd4f63344dfcf2",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/theatre-dopera-spatial.html": {
+  "hash": "e5a5084ab8f3591c",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/this-person-does-not-exist.html": {
+  "hash": "8fce7d59c242e60d",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/types-of-rock.html": {
+  "hash": "fdd8fa717d1e81bb",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/unfinished-votes.html": {
+  "hash": "85fb139f67283406",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/unsupervised.html": {
+  "hash": "30bffa020c4caab2",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/until-we-meet-again.html": {
+  "hash": "46c909d796a42484",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/val-kilmer-voice.html": {
+  "hash": "0d0c35a2d47494e5",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/wexton-voice.html": {
+  "hash": "93f2a76cfb5ac585",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/whispers-from-the-star.html": {
+  "hash": "d622bd171b468784",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/project/wobbles.html": {
+  "hash": "d8b425c9913014bf",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/project/zarya-of-the-dawn.html": {
+  "hash": "52fb660710cd7475",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/": {
+  "hash": "3432dc21a23acfbb",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/art.html": {
+  "hash": "7ec40b32a564b7e9",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/data.html": {
+  "hash": "cb18294c3ed06623",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/design.html": {
+  "hash": "9d13e79d1cbcf1dd",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/education.html": {
+  "hash": "bb2f0991903f4179",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/games.html": {
+  "hash": "6db0eaa0f01b5bcc",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/illustration.html": {
+  "hash": "2dd7078e8308d2b0",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/music.html": {
+  "hash": "a33a380fb3216a28",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/physical.html": {
+  "hash": "47ed50e80d84bef7",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/software.html": {
+  "hash": "a7081db9a304daf6",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/video.html": {
+  "hash": "1ecb0b5499f8667a",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/websites.html": {
+  "hash": "1b15cb92f8ad391a",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/categoria/writing.html": {
+  "hash": "bbe820bece1b8ff7",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/a-lucky-greyhound.html": {
+  "hash": "aa38a16cbc034a4c",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/ai-chair.html": {
+  "hash": "8548e2a9b41af19b",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/ai-dungeon.html": {
+  "hash": "36da7d92df4223a1",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/ai-history-timeline.html": {
+  "hash": "fa80ae3a1f784e3a",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/air-head.html": {
+  "hash": "e0f9f2c9ae2ad85f",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/alphafold-db.html": {
+  "hash": "f48327a318b054ba",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/artcraft.html": {
+  "hash": "3b4f117715742108",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/australian-culture.html": {
+  "hash": "ac76db72c058059f",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/be-my-ai.html": {
+  "hash": "d79b0d738212d860",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/bitchat.html": {
+  "hash": "4921b0b1ebbac709",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/blob-opera.html": {
+  "hash": "a85e2ccd9b723ab2",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/brazilian-culture.html": {
+  "hash": "425926955f119d54",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/cal-ai.html": {
+  "hash": "df265b131e73b182",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/contexto.html": {
+  "hash": "4495d4aff32afc90",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/dali-lives.html": {
+  "hash": "53bb28567c402d62",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/death-of-an-author.html": {
+  "hash": "44677b2d14795e9b",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/deep-empathy.html": {
+  "hash": "9d458053d4eef969",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/deep-nostalgia.html": {
+  "hash": "d162eb66e3e8b3b0",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/edmond-de-belamy.html": {
+  "hash": "645bc04e56ce2e00",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/el-eternauta.html": {
+  "hash": "270f6571b20dce58",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/flood-hub.html": {
+  "hash": "d126d44f2c3c222b",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/fly-pieter.html": {
+  "hash": "7f08aaf9a6343375",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/goats.html": {
+  "hash": "cf56e56565e50dd4",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/guia-de-argumentacao.html": {
+  "hash": "4471a47d05d2a683",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/heart-part-5.html": {
+  "hash": "ce6dc5a0d7255993",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/heinz-ai-ketchup.html": {
+  "hash": "462e70d114f98d25",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/infinite-craft.html": {
+  "hash": "2647a8ba12009511",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/kalshi-nba-finals.html": {
+  "hash": "572936254bc126e6",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/khanmigo.html": {
+  "hash": "bf757038d72e6735",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/lost-tapes-27-club.html": {
+  "hash": "391b5ad940e415a2",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/make-real.html": {
+  "hash": "e78ff9f39dbef731",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/malaria-must-die.html": {
+  "hash": "c5ee2fe07640e1b4",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/merlin-sound-id.html": {
+  "hash": "112a40adccb3c0c2",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/mihaela-matei.html": {
+  "hash": "d3a7003efd1fd226",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/next-rembrandt.html": {
+  "hash": "5705bc2a14af8b17",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/nothin-beats-a-cheeseburger.html": {
+  "hash": "a9e863dc0be4cb84",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/now-and-then.html": {
+  "hash": "4ba45d92c7d288ff",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/oasis.html": {
+  "hash": "a902a2a90faa743f",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/pedigree-adoptable.html": {
+  "hash": "20055f312629e25d",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/pharmako-ai.html": {
+  "hash": "3a6656710db4d668",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/proto.html": {
+  "hash": "63f832972ed3f242",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/quick-draw.html": {
+  "hash": "f214d5769cae87de",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/seeing-ai.html": {
+  "hash": "078018b3a9b82c71",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/seek-inaturalist.html": {
+  "hash": "1e4c0ca0601f4126",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/semantle.html": {
+  "hash": "937c957d7e19951f",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/starling.html": {
+  "hash": "2b4695f6b7256b82",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/suck-up.html": {
+  "hash": "7084a8e79056fbdc",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/sunspring.html": {
+  "hash": "96fef3a859874e7d",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/sympathy-tower-tokyo.html": {
+  "hash": "b3f1d2cb0aaf2991",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/the-crow.html": {
+  "hash": "3d76a4cfae624421",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/the-frost.html": {
+  "hash": "17e1f9621400bb6d",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/the-way-of-code.html": {
+  "hash": "9f6297270c51dec5",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/theatre-dopera-spatial.html": {
+  "hash": "b354faf3eaad7b25",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/this-person-does-not-exist.html": {
+  "hash": "916beb498b15cb53",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/types-of-rock.html": {
+  "hash": "acc3f9dedbb88779",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/unfinished-votes.html": {
+  "hash": "278241623e2eda0f",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/unsupervised.html": {
+  "hash": "205e374fec4b9e1c",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/until-we-meet-again.html": {
+  "hash": "d824d25189fbac94",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/val-kilmer-voice.html": {
+  "hash": "550ed803bf0f5f98",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/wexton-voice.html": {
+  "hash": "4d9d09536016651e",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/whispers-from-the-star.html": {
+  "hash": "e392497f090d6b00",
+  "date": "2026-12-27"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/wobbles.html": {
+  "hash": "4519d2236dfcfc28",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/projeto/zarya-of-the-dawn.html": {
+  "hash": "a1cbb4c2f5df6a70",
+  "date": "2026-12-24"
+ },
+ "https://curatedai.biblioverse.org/pt/sobre.html": {
+  "hash": "60567f5ce70d5cf3",
+  "date": "2026-12-27"
+ }
+}

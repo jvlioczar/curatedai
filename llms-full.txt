@@ -14,7 +14,7 @@ Curated AI is a human-curated catalogue of works made with the help of AI that a
 
 Three degrees of AI:
 
-- AI-assisted: AI was a support tool. The work would exist without it, just slower.
+- AI-assisted: AI was one part of the work: a support tool, or one feature inside something people built.
 - Co-created: Human and AI in dialogue. Neither could have made this alone.
 - Human-directed: AI produced most of the material; a person chose, cut, corrected and signed it.
 
@@ -40,11 +40,11 @@ A project needs to be useful, to show an innovative way of using AI, and to have
 
 ### What stays out
 
-Anything with the default AI aesthetic and nothing else. Deepfakes made without consent. Work that hides how it was made. Projects whose only merit is that a machine produced them.
+Anything with the default AI aesthetic and nothing else. Deepfakes made to deceive or to harm someone. When we find no public statement that the people portrayed gave permission, the entry says so. Work that hides how it was made. Projects whose only merit is that a machine produced them.
 
 ### Three degrees
 
-Each entry states how much the machine did. AI-assisted: the work would exist without it. Co-created: human and model in dialogue. Human-directed: the model produced most of the material and a person chose, cut and corrected it. None is better than the others; honesty is the point.
+Each entry states how much the machine did. AI-assisted: AI was one part of the work, a support tool or a feature inside something people built. Co-created: human and model in dialogue. Human-directed: the model produced most of the material and a person chose, cut and corrected it. None is better than the others; honesty is the point.
 
 ### References
 
@@ -52,7 +52,7 @@ The anti-slop criterion owes a debt to the communities that document bad AI work
 
 ### How to suggest
 
-Send a link, who made it, which tools were used and where the human came in. Every suggestion is read by a person. Entries marked as seeds were written from public sources and are being reviewed.
+Write to BiblioVerse on LinkedIn with a link, who made it, which tools were used and where the human came in. Every suggestion is read by a person. Entries marked as seeds were written from public sources and are being reviewed.
 
 ## Websites & web apps
 
@@ -60,7 +60,7 @@ Sites, landing pages, online tools and browser experiences where AI did real wor
 
 ### Australian Culture (2026)
 
-- By: Julio Cesar Prava / BiblioVerse
+- By: BiblioVerse
 - Country: Australia
 - Category: Websites & web apps
 - Also: Education & explainers
@@ -72,11 +72,11 @@ Sites, landing pages, online tools and browser experiences where AI did real wor
 
 A guide to understand Australia and Australians: famous Aussies, cities, food, slang dictionary, key dates, brands and curiosities, in English and Portuguese.
 
-**Where the human came in:** The author chose the sections and the entries, wrote from the perspective of someone who moved there, and keeps every item in one data file per language so nothing goes live unread.
+**Where the human came in:** The author chose the sections and the entries, wrote from the perspective of someone who moved there, and keeps every item in one data file per language so nothing goes live unread. This is a BiblioVerse project, made by the same people who keep this catalogue. A person reviewed everything in it.
 
 **Why it is not slop:** A cultural guide with a point of view, not a generated listicle. Each entry links to a reference so the reader can check it.
 
-_Seed entry: written from public sources and awaiting editorial review._
+_Entry written by BiblioVerse, which made this project._
 
 ### Blob Opera (2020)
 
@@ -92,7 +92,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 Four blobs sing opera as you drag them up and down, harmonising in real time with voices learned from sixteen hours of four real singers.
 
-**Where the human came in:** Li designed the blobs, the interaction and the harmony rules; the singers were credited and recorded for the purpose; the model sings only from what it learned from them.
+**Where the human came in:** Li designed the blobs, the interaction and the harmony rules; the singers Christian Joel, Frederick Tong, Joanna Gamble and Olivia Doutney recorded for the project; the model sings only from what it learned from them.
 
 **Why it is not slop:** Joyful, instant and honest about what you hear: not the singers, but a machine's idea of them.
 
@@ -100,7 +100,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 ### Brazilian Culture (2026)
 
-- By: Julio Cesar Prava / BiblioVerse
+- By: BiblioVerse
 - Country: Brazil
 - Category: Websites & web apps
 - Also: Education & explainers
@@ -112,11 +112,11 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 A journey to understand Brazil and Brazilians, built for foreigners: people, cities, food, music, dates and curiosities, in English and Portuguese.
 
-**Where the human came in:** A Brazilian author selected what a foreigner actually needs to know, wrote and reviewed both language versions, and removed sources that did not hold up.
+**Where the human came in:** A Brazilian author selected what a foreigner actually needs to know, wrote and reviewed both language versions, and removed sources that did not hold up. This is a BiblioVerse project, made by the same people who keep this catalogue. A person reviewed everything in it.
 
 **Why it is not slop:** Local knowledge shaping what the model drafts. The site explains Brazil the way a Brazilian would to a friend, with references.
 
-_Seed entry: written from public sources and awaiting editorial review._
+_Entry written by BiblioVerse, which made this project._
 
 ### Contexto (2022)
 
@@ -126,39 +126,21 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Also: Games & interactive
 - Purpose: Entertainment
 - Degree of AI: Co-created
-- Tools: GloVe word embeddings
+- Tools: AI word-similarity algorithm
 - Visit the project: https://contexto.me
 - Curated AI: https://curatedai.biblioverse.org/project/contexto.html
 
-The Brazilian answer to Semantle: guess the secret word by meaning, ranked by a language model. At its peak in Brazil about 300,000 people played in a single day, by the creator's estimate.
+The Brazilian answer to Semantle: find the secret word from a ranking made by an AI algorithm, which compares how words are used across thousands of texts. At its peak in Brazil about 300,000 people played in a single day, by the creator's estimate.
 
 **Where the human came in:** A Brazilian engineer living in Norway wanted the game in Portuguese, rebuilt it with a ranking instead of a score and made sharing results part of the design from the start.
 
-**Why it is not slop:** A better version of someone else's idea, made for a language the original ignored. The ranking is friendlier than the score.
-
-_Seed entry: written from public sources and awaiting editorial review._
-
-### The Global Studio (2026)
-
-- By: The Global Studio
-- Category: Websites & web apps
-- Purpose: Public utility & accessibility
-- Degree of AI: AI-assisted
-- Tools: Next.js, OpenFreeMap
-- Visit the project: https://www.theglobal.studio
-- Curated AI: https://curatedai.biblioverse.org/project/the-global-studio.html
-
-Open jobs, sports, tenders and live events from around the world on a single map and globe, each with a direct link to the original source.
-
-**Where the human came in:** The team reads job openings straight from companies' own recruiting systems, with no job-board copies and no rewriting, and lists its 38 sources.
-
-**Why it is not slop:** Data first and stated plainly: what is collected, who sees it, and a promise not to sell it or train AI on it. Pins are blurred to the neighbourhood.
+**Why it is not slop:** An open adaptation of someone else's idea, brought to Portuguese with one clear change: a ranking, easier to read than a score.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
 ### GOATs (2026)
 
-- By: Julio Cesar Prava / BiblioVerse
+- By: BiblioVerse
 - Country: Brazil
 - Category: Websites & web apps
 - Also: Data & science
@@ -170,11 +152,11 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 Who is the greatest athlete of all time in each sport? GOATs, legends, stars and prospects across more than 300 disciplines, each with sources and a verification level.
 
-**Where the human came in:** The author set the tiers and the rules, chose the athletes, and labelled each entry with how well it was checked instead of hiding the uncertainty.
+**Where the human came in:** The author set the tiers and the rules, chose the athletes, and labelled each entry with how well it was checked instead of hiding the uncertainty. This is a BiblioVerse project, made by the same people who keep this catalogue. A person reviewed everything in it.
 
 **Why it is not slop:** A ranking site that shows its confidence level on every pick. The opposite of a generated top-ten with no sources.
 
-_Seed entry: written from public sources and awaiting editorial review._
+_Entry written by BiblioVerse, which made this project._
 
 ### Google Flood Hub (2022)
 
@@ -232,7 +214,7 @@ A UI/UX designer's portfolio built on Lovable: a dark, cinematic single page wit
 
 **Where the human came in:** Matei has more than fifteen years in visual arts and a master's from an arts university in Romania. She set the concept, the story and the interactions, and built the site with Lovable.
 
-**Why it is not slop:** Nothing here looks like a template: the structure follows the designer's story, the case studies are the designer's own work, and the site is listed on Made with Lovable.
+**Why it is not slop:** Nothing here looks like a template: the structure follows a personal story, the case studies are Matei's own work, and the site is listed on Made with Lovable.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -252,7 +234,7 @@ A game that asks you to doodle an object in twenty seconds while a neural networ
 
 **Where the human came in:** The team designed the game, the prompts and the voice, and later released the fifty million drawings openly, with tools to explore them.
 
-**Why it is not slop:** It taught millions what a classifier is without a single explanation, and gave the data back to the public.
+**Why it is not slop:** Playing it shows how a classifier works, with no lesson attached, and the drawings went back to the public.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -272,27 +254,7 @@ A daily word game where every guess gets a score for how close its meaning is to
 
 **Where the human came in:** Turner built the first version in a couple of hours in the wake of Wordle and tested it with three friends. He later added a hint button to ease the difficulty.
 
-**Why it is not slop:** A game that could only exist with a language model, and that uses it for one thing: a number. Nothing generated, nothing to look at, just meaning as a mechanic.
-
-_Seed entry: written from public sources and awaiting editorial review._
-
-### Thamires Lopes, portfolio (2026)
-
-- By: Thamires Lopes
-- Country: Brazil
-- Category: Websites & web apps
-- Also: Illustration & image
-- Purpose: Personal & memory, Commercial
-- Degree of AI: AI-assisted
-- Tools: HTML, CSS, JavaScript
-- Visit the project: https://thamireslopes.com
-- Curated AI: https://curatedai.biblioverse.org/project/thamires-lopes.html
-
-A designer's portfolio as an illustrated purple desk: switch the old computer on and a small operating system opens, with windows for projects, CV and gallery, plus games, a lo-fi player, Paint and a guestbook.
-
-**Where the human came in:** Lopes, a graphic and digital designer doing a master's on how older people use digital public services, designed the room and wrote every window; the case studies are her agency and in-house work.
-
-**Why it is not slop:** It has one idea, executed all the way down to the clock on the wall and the sticky notes. The games and jokes serve the work instead of hiding it.
+**Why it is not slop:** A game that depends on a word-embedding model and uses it for one thing: a number. Nothing is generated; meaning is the mechanic.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -309,7 +271,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 A single page that shows a new photorealistic face on every reload, none of which belongs to a real person. In late 2026 it still worked, but its domain was up for sale.
 
-**Where the human came in:** Wang's contribution was the framing: one face at a time and no interface, which let anyone see what a GAN could do.
+**Where the human came in:** NVIDIA researchers created StyleGAN, the model behind the faces. Wang's contribution was the presentation: one face at a time and no interface, which let anyone see what a GAN could do.
 
 **Why it is not slop:** The page made a new risk visible and never pretended the faces were real. The name said it all.
 
@@ -317,7 +279,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 ### Types of Rock (2026)
 
-- By: Julio Cesar Prava / BiblioVerse
+- By: BiblioVerse
 - Country: Brazil
 - Category: Websites & web apps
 - Also: Education & explainers
@@ -329,11 +291,11 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 The theory of evolution applied to rock music: 97 genres on an interactive tree with history, sound, genealogy and the greatest artists of each.
 
-**Where the human came in:** The author defined the structure, the evolutionary metaphor and the rankings, reviewed every genre page and corrected the generated text.
+**Where the human came in:** The author defined the structure, the evolutionary metaphor and the rankings, reviewed every genre page and corrected the generated text. This is a BiblioVerse project, made by the same people who keep this catalogue. A person reviewed everything in it.
 
 **Why it is not slop:** A static site generated from data files, so every fact lives in one place and is checked by a person before it reaches the page.
 
-_Seed entry: written from public sources and awaiting editorial review._
+_Entry written by BiblioVerse, which made this project._
 
 ## Software & tools
 
@@ -350,7 +312,7 @@ Apps, extensions, scripts, automations and open-source projects built with or ar
 - Visit the project: https://github.com/storytold
 - Curated AI: https://curatedai.biblioverse.org/project/artcraft.html
 
-Free, open-source desktop apps written in Rust, seven at launch and more since, to replace Photoshop, Premiere, Lightroom and the rest of Adobe's suite, coded with AI in a matter of days.
+Free, open-source desktop apps written in Rust, seven at launch and more since, pitched as alternatives to Photoshop, Premiere, Lightroom and other Adobe apps, coded with AI in a matter of days.
 
 **Where the human came in:** A developer with fifteen years in the industry chose the scope, the language and the licences, directed the generation app by app and shipped the result on GitHub as early alpha.
 
@@ -371,9 +333,9 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 Blind and low-vision users photograph anything and receive a detailed description, with a human volunteer one tap away.
 
-**Where the human came in:** Built on a decade-old volunteer network. Users and accessibility experts tested the feature for months before launch, and the human line never went away.
+**Where the human came in:** Built on a decade-old volunteer network. Users and accessibility experts tested the feature for months before launch.
 
-**Why it is not slop:** The AI answers a real need faster than a person can, and the volunteers are still there when a person is needed.
+**Why it is not slop:** The AI meets a real everyday need, and the volunteers are still there when a person is needed.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -388,7 +350,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Visit the project: https://github.com/permissionlesstech/bitchat
 - Curated AI: https://curatedai.biblioverse.org/project/bitchat.html
 
-A messenger that works with no internet, hopping between phones over Bluetooth, written by Twitter's co-founder in a weekend with an AI coding agent.
+A messenger that works with no internet, hopping between phones over Bluetooth, written by a co-founder of Twitter in a weekend with an AI coding agent.
 
 **Where the human came in:** Dorsey chose the protocol and the no-server design, published the code, and, as security researchers questioned it, added a warning that the app had not had an external security review.
 
@@ -409,9 +371,9 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 Photograph your plate and the app estimates its calories. Started by two high-school friends, it passed 15 million downloads and was bought by MyFitnessPal in 2026.
 
-**Where the human came in:** The founders chose a single use case and built a small team around it. The revenue figures come from the companies, not from an audit.
+**Where the human came in:** The two students and two other co-founders chose a single use case and built a small team around it. The download figure comes from the companies, not from an audit.
 
-**Why it is not slop:** Included as the clearest case of a tiny team turning a model into a product people pay for. The claimed ninety percent accuracy is the thing to question. In April 2026 Apple briefly pulled the app over its billing design, and it returned after changes.
+**Why it is not slop:** Included as a clear case of a tiny team turning a model into a product people pay for. The claimed ninety percent accuracy is the thing to question. In April 2026 Apple briefly pulled the app over its billing design, and it returned after changes.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -429,9 +391,9 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 Upload an old family photo and the face blinks, turns and smiles. The company counted 50 million animations in the first 18 days.
 
-**Where the human came in:** The genealogy company limited it to still photos, blocked speech on purpose to avoid deepfake abuse, and labelled every result as synthetic.
+**Where the human came in:** The genealogy company limited it to still photos and left speech out on purpose to avoid deepfake abuse.
 
-**Why it is not slop:** A deliberately narrow use of face animation, with the guardrails stated up front. It moved people because of what it refused to do.
+**Why it is not slop:** A deliberately narrow use of face animation, with the guardrails stated up front. Reactions were split: the company itself says some people find it magical and others find it creepy.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -447,7 +409,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Visit the project: https://www.khanmigo.ai
 - Curated AI: https://curatedai.biblioverse.org/project/khanmigo.html
 
-A tutor that refuses to give the answer: it asks questions, hints and checks the student's reasoning instead.
+A tutor designed not to hand over the answer: it asks questions, gives hints and checks the student's reasoning.
 
 **Where the human came in:** Khan Academy's team wrote the prompts from research on how good tutors work, ran a pilot with teachers and students, and tied the tool to its own content library.
 
@@ -489,7 +451,7 @@ A free app that narrates the world for blind users: reads text and documents, re
 
 **Where the human came in:** Led by an engineer who is blind himself, built with the blind community and refined over years of feedback from daily use.
 
-**Why it is not slop:** Designed by the people who need it, years before chatbots. Still the model for what assistive AI should feel like.
+**Why it is not slop:** Designed with people who need it, years before chatbots, and still free.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -512,25 +474,6 @@ Point the camera at a plant, bug or animal and the app identifies it on the devi
 
 _Seed entry: written from public sources and awaiting editorial review._
 
-### ThreeUI (2026)
-
-- By: Meng To / Design+Code
-- Category: Software & tools
-- Also: Graphic design & branding
-- Purpose: Commercial, Education
-- Degree of AI: Co-created
-- Tools: Three.js, React, MCP
-- Visit the project: https://threeui.com
-- Curated AI: https://curatedai.biblioverse.org/project/threeui.html
-
-A catalogue of Three.js landing pages, scenes, shaders, buttons and text effects, with a free MIT Community edition and a paid Pro tier served to AI coding clients over MCP.
-
-**Where the human came in:** Meng To, who founded Design+Code, curates the catalogue; every Community release goes through a reviewed pull request, and each item ships with its own implementation prompt.
-
-**Why it is not slop:** The pieces are art-directed, not default: each scene has its own world, type and palette, and the source is readable code a person can open and change.
-
-_Seed entry: written from public sources and awaiting editorial review._
-
 ## Games & interactive
 
 Games, interactive fiction, simulators and digital toys where AI is a mechanic, not a gimmick.
@@ -546,7 +489,7 @@ Games, interactive fiction, simulators and digital toys where AI is a mechanic, 
 - Visit the project: https://aidungeon.com
 - Curated AI: https://curatedai.biblioverse.org/project/ai-dungeon.html
 
-The text adventure that first showed a language model could run an open-ended story with a player.
+A text adventure that was among the first to let a language model run an open-ended story with a player.
 
 **Where the human came in:** Walton built the game loop, the memory tricks and the genre prompts that keep the model on track; the community wrote the scenarios.
 
@@ -570,7 +513,7 @@ A multiplayer flight simulator in the browser, coded almost entirely by promptin
 
 **Where the human came in:** Levels chose every feature, tested each change live in public, fixed what the models broke and ran the business around it.
 
-**Why it is not slop:** Proof that vibe coding can ship a product if a person with taste stays in the loop. The game is crude on purpose and honest about it.
+**Why it is not slop:** An early example of vibe coding becoming a product, with one person deciding and testing all along. The game is crude, and its own page says it was made entirely with AI. In December 2026 that page opens version 2.0, made with a newer model, and links to the original.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -609,7 +552,7 @@ A playable Minecraft-like world with no game engine: every frame is generated by
 
 **Where the human came in:** The teams trained and released the model, published a smaller version openly and were upfront that the world drifts and forgets what is behind you.
 
-**Why it is not slop:** Included as a landmark: the first widely played demo of a game that exists only inside a model. Its instability is the point, and the training data raised fair questions.
+**Why it is not slop:** Included as a landmark: the first widely played demo of a game that exists only inside a model. The model was trained on videos of Minecraft gameplay. Decart did not say whether it had permission, and Microsoft, which owns Minecraft, said this version was not officially sanctioned.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -624,7 +567,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Visit the project: https://www.playsuckup.com
 - Curated AI: https://curatedai.biblioverse.org/project/suck-up.html
 
-You are a vampire who must talk his way into people's homes; every neighbour is a language-model character who can be convinced or offended.
+You are a vampire who must talk your way into people's homes; every neighbour is a language-model character who can be convinced or offended.
 
 **Where the human came in:** The studio designed the town, the characters and the rules; the model improvises the conversations.
 
@@ -687,7 +630,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 An existing dance film, Painted, re-painted frame by frame by an image model guided by the prompt of a crow.
 
-**Where the human came in:** Marshall chose the source film, by Duncan McDowall and Dorotea Saykaly, and wrote the prompt; the dancer's movement carries the piece.
+**Where the human came in:** Marshall found the source film, by Duncan McDowall and Dorotea Saykaly, on YouTube and wrote the prompt; the dancer's movement carries the piece.
 
 **Why it is not slop:** A real body and a real choreography anchor every frame. The AI adds a painterly layer, it does not replace the performance.
 
@@ -708,7 +651,7 @@ Visitors to the Dalí Museum in Florida are greeted by a life-size Salvador Dal�
 
 **Where the human came in:** The team worked with more than 6,000 frames of archive footage, one actor performed the body and another the voice, and the lines draw on Dalí's own interviews and letters.
 
-**Why it is not slop:** A deepfake used in the open, with permission from the Dalí Foundation, to teach. The technology serves the museum, not the other way around.
+**Why it is not slop:** A deepfake used in the open, with permission from the Dalí Foundation, to teach. Visitors know from the start that this is a recreation.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -723,11 +666,11 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Visit the project: https://www.ibc.org/artificial-intelligence/news/netflix-embraces-generative-ai-for-argentine-tv-series/22053
 - Curated AI: https://curatedai.biblioverse.org/project/el-eternauta.html
 
-The first Netflix original with generative AI in its final footage: a building collapse in Buenos Aires that the show's budget could not have covered the traditional way.
+The first Netflix original with generative AI in its final footage: a building collapse in Buenos Aires that, according to Netflix, the show's budget could not have covered the traditional way.
 
-**Where the human came in:** The Argentine creative team directed the sequence with Netflix's in-house effects group.
+**Where the human came in:** Bruno Stagnaro created and directed the series, based on the comic by Héctor Germán Oesterheld and Francisco Solano López. The team made the sequence with Eyeline Studios, an innovation group within Netflix.
 
-**Why it is not slop:** Included as a landmark, with the labour debate it started. One sequence, disclosed by the company itself, in a series that nobody mistook for slop.
+**Why it is not slop:** Included as a landmark, with the labour debate it started. One sequence, disclosed by the company itself.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -744,7 +687,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 A twelve-minute science-fiction film in which every shot started as a DALL·E 2 image, later animated.
 
-**Where the human came in:** People at Waymark wrote the screenplay and directed the film, chose the images shot by shot and animated the still faces with a separate tool.
+**Where the human came in:** Josh Rubin, an executive producer at Waymark, wrote and directed the film. The team chose the images shot by shot and animated the still faces with a separate tool.
 
 **Why it is not slop:** Instead of hiding the artificiality, the film uses it as the texture of a frozen world. The limitation becomes style.
 
@@ -766,7 +709,7 @@ A music video in which Kendrick Lamar's face morphs into O.J. Simpson, Kanye Wes
 
 **Where the human came in:** Lamar performed every line on camera; the deepfake studio founded by the South Park creators applied the faces; the final verse is written from Nipsey Hussle's point of view.
 
-**Why it is not slop:** Deepfakes used as a storytelling device by the artist himself, in the open. The technique serves the lyric about identity, not the other way around.
+**Why it is not slop:** Included as a landmark: deepfakes used openly, as part of a lyric about identity. We found no public statement that the people shown, or their families, gave permission, and that question belongs with the work.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -781,7 +724,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Visit the project: https://www.npr.org/2025/06/23/nx-s1-5432712/ai-video-ad-kalshi-advertising-nba-finals
 - Curated AI: https://curatedai.biblioverse.org/project/kalshi-nba-finals.html
 
-A deliberately chaotic thirty-second spot generated with Veo 3 for about two thousand dollars of prompting, aired during the 2025 NBA Finals.
+A deliberately chaotic thirty-second spot for Kalshi, a prediction market where people trade on the outcome of events, generated with Veo 3 for about two thousand dollars of prompting, aired during the 2025 NBA Finals.
 
 **Where the human came in:** A filmmaker took ideas and dialogue from the client, developed the script and shot list with Gemini and ChatGPT, ran three to four hundred generations to get fifteen usable clips, and cut them by hand.
 
@@ -820,9 +763,9 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 A campaign video in which David Beckham's lips are synced to nine languages so that the voices of survivors and doctors speak through him.
 
-**Where the human came in:** Survivors and doctors gave their voices and Beckham recorded on camera. The company that made the lip sync describes the technique in its own case study.
+**Where the human came in:** Survivors and doctors gave their voices and Beckham recorded on camera. The company that made the lip sync describes the technique in its own case study. The campaign was by R/GA London.
 
-**Why it is not slop:** Synthetic media used to pass the microphone, not to put words in someone's mouth.
+**Why it is not slop:** Synthetic media used to pass the microphone: a famous face, with Beckham taking part, carries voices that rarely get heard.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -856,7 +799,7 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 The trailer for an animated short set in the abandoned farmland of the American West in 2070: a lone starling looking for a place to nest wakes Terra, a dormant farm AI, and together they uncover the farm's past and start to heal the land.
 
-**Where the human came in:** Bradley wrote, directed and illustrated it: every shot, character and prop was drawn by hand, with nothing generated. Each element was then animated on its own against flat green in Google Flow and composited back onto his drawing. Jay White co-animated, and the music and sound are by Drazen Bosnjak and Q Department.
+**Where the human came in:** Bradley wrote, directed and illustrated it: every shot, character and prop was drawn by hand, with nothing generated. Each element was then animated on its own against flat green in Google Flow and composited back onto his drawing. Jay White co-animated, and the music and sound are by Drazen Bosnjak and Q Department. The project came out of Google's Flow Sessions.
 
 **Why it is not slop:** The model never draws, it only moves what the illustrator drew, one layer at a time, so the linework, colour and composition stay his. The 11 shots took seven and a half weeks.
 
@@ -896,7 +839,7 @@ A two-minute short in the style of stop motion: Bram, a stone golem in a forgott
 
 **Where the human came in:** Wieland, an art director from Luxembourg based in Germany, researched dandelion life cycles and amber before designing the characters, and redrew them until the models could read every feature. She animated approved stills with Veo, then built her own tool to drop each clip to 8 to 12 frames per second, the stepped rhythm of real puppets.
 
-**Why it is not slop:** The handmade look is a choice made in post, not a filter: smooth generated motion was deliberately broken into steps so it would feel like miniatures shaped by hand. She presented the film on a panel at the Tribeca Festival in 2026.
+**Why it is not slop:** The handmade look is a choice made in post, not a filter: smooth generated motion was deliberately broken into steps so it would feel like miniatures shaped by hand. She presented the film on a panel about Google Flow at the Tribeca Festival in 2026.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -914,7 +857,7 @@ A short cross-country epic: when an enormous creature emerges in New York, a wom
 
 **Where the human came in:** Almost every one of the roughly 70 shots began with a start frame Slamowitz built in Nano Banana, from character, style and composition references and real locations found on Google Earth and Google Maps; only then did Gemini Omni animate it. He cut a rough edit every day and generated only what the edit needed.
 
-**Why it is not slop:** The film is fully generated, but nothing in it is left to chance: the frame is locked before anything moves, so the runner and the creature stay consistent across about 15 locations and a whole country.
+**Why it is not slop:** The film is fully generated, but little is left to chance: in almost every shot the frame is locked before anything moves, so the runner and the creature stay consistent across about 15 locations and a whole country.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -954,9 +897,9 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 The last Beatles song, finished from a 1970s John Lennon demo after machine learning separated his voice from the piano.
 
-**Where the human came in:** Nothing was generated. Paul McCartney and Ringo Starr recorded new parts, George Harrison's 1995 guitar was kept, and Giles Martin produced the mix.
+**Where the human came in:** McCartney has said nothing was artificially created. He and Ringo Starr recorded new parts, and George Harrison's 1995 guitar was kept. McCartney and Giles Martin produced the song, and Spike Stent mixed it in stereo.
 
-**Why it is not slop:** AI as a restoration tool, used only to recover something that already existed. The clearest case of technology serving the work.
+**Why it is not slop:** AI as a restoration tool, used only to recover something that already existed.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -975,7 +918,7 @@ An album recorded with Spawn, a neural network Herndon trained on her own voice 
 
 **Where the human came in:** Herndon built and trained the model with Mat Dryhurst and Jules LaPlace, wrote the songs, and treated Spawn as one more voice in an ensemble.
 
-**Why it is not slop:** The training data is consensual and the model is a collaborator with a credited role. The record sounds like nothing else.
+**Why it is not slop:** The training data is consensual and the model is a collaborator with a credited role.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1036,7 +979,7 @@ Photos of Boston, London and other cities rendered as if they had suffered the w
 
 **Where the human came in:** Researchers at MIT and UNICEF's innovation office framed the question and used the simulated images in a controlled experiment with 3,000 participants.
 
-**Why it is not slop:** Image generation with a stated goal and an experiment to test it. The pictures exist to move people toward a cause.
+**Why it is not slop:** Image generation with a stated goal and an experiment to test it. The pictures exist to bring people closer to a cause.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1051,11 +994,11 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Visit the project: https://www.copyright.gov/rulings-filings/review-board/docs/Theatre-Dopera-Spatial.pdf
 - Curated AI: https://curatedai.biblioverse.org/project/theatre-dopera-spatial.html
 
-The Midjourney image that won first place in the digital art category of the Colorado State Fair and started the debate about AI in art competitions.
+The Midjourney image that won first place in the digital art category of the Colorado State Fair and fuelled the debate about AI in art competitions.
 
 **Where the human came in:** Allen told the US Copyright Office he entered at least 624 prompts and revisions to reach the first version, then fixed flaws in Photoshop and upscaled the image before printing it on canvas.
 
-**Why it is not slop:** Included as a landmark, not as a model. It shows how much iteration sits behind a single frame, and how little the law recognises that.
+**Why it is not slop:** Included as a landmark, not as a model. Allen says his prompts and choices make him the author. The Copyright Office refused the registration because he would not exclude the AI-generated parts, and he took the case to a federal court in Colorado.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1074,7 +1017,7 @@ A short graphic novel whose images were generated with Midjourney and whose text
 
 **Where the human came in:** Kashtanova wrote the story, chose and arranged hundreds of images, and edited them into panels. The US Copyright Office protected the text and arrangement, not the images.
 
-**Why it is not slop:** The case that drew the line between generated material and authored work. The cover names Midjourney, but the first copyright application did not disclose it, and that omission is part of the story.
+**Why it is not slop:** A key case on the line between generated material and authored work. Kashtanova's lawyer argued that Midjourney was only an assistive tool; the Office did not accept that for the images. The cover names Midjourney, but the first copyright application did not disclose it, and that omission is part of the story.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1093,7 +1036,7 @@ Identities, posters, typography, packaging and editorial design that used AI as 
 - Visit the project: https://www.creativebloq.com/news/heinz-ai-draw-ketchup
 - Curated AI: https://curatedai.biblioverse.org/project/heinz-ai-ketchup.html
 
-Heinz asked an image model to draw ketchup in every style it could think of, and almost every result came back shaped like a Heinz bottle.
+Heinz asked an image model to draw ketchup in every style it could think of, and almost every result the campaign showed looked like a Heinz bottle.
 
 **Where the human came in:** The agency chose the prompts, curated the outputs and framed the whole thing as a continuation of its earlier campaign in which people were asked to draw ketchup.
 
@@ -1117,7 +1060,7 @@ A new 'Rembrandt' portrait computed from 346 paintings and printed in 3D to repr
 
 **Where the human came in:** Data scientists, engineers and art historians worked for 18 months. Analysis of the paintings pointed to the subject, and the team printed thirteen layers of ink to match the surface.
 
-**Why it is not slop:** An early and careful study of a master's style, framed as research, with the museum in the room.
+**Why it is not slop:** An early study of a master's style, presented as research and not as a rediscovered painting.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1130,14 +1073,14 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Purpose: Activism & causes, Commercial
 - Degree of AI: AI-assisted
 - Tools: Custom image model
-- Visit the project: https://nexusstudios.com/insight/pedigree-ai-cannes-lions-grand-prix-2024/
+- Visit the project: https://nexusstudios.com/work/pedigree-adoptable/
 - Curated AI: https://curatedai.biblioverse.org/project/pedigree-adoptable.html
 
 A model turns amateur shelter photos into studio-quality portraits, so every Pedigree ad becomes an ad for a real dog waiting in a shelter nearby.
 
-**Where the human came in:** Shelter staff photographed the dogs, the agency built the pipeline and the local ad placement, and each ad linked to that dog's adoption page. Cannes Lions gave it the Outdoor Grand Prix in 2024.
+**Where the human came in:** Shelter staff photographed the dogs, Nexus Studios developed the image technology with the agency Colenso BBDO, and digital posters showed each dog near the shelter where that dog was waiting. Cannes Lions gave it the Outdoor Grand Prix in 2024.
 
-**Why it is not slop:** The AI is a photographer's assistant for animals that could not afford one. According to the campaign, half of the featured dogs were adopted within two weeks.
+**Why it is not slop:** The AI improves the picture; the dog, the shelter and the adoption are real. According to the campaign, half of the featured dogs were adopted within two weeks.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1160,7 +1103,7 @@ A murder-mystery novella written with three language models, published by Pushki
 
 **Where the human came in:** Marche wrote the plot, the prompts and the final edit, and says about 95% of the words are machine-generated under his direction.
 
-**Why it is not slop:** A novel about AI authorship that is itself an experiment in AI authorship, published under a pen name with the method explained by its author.
+**Why it is not slop:** A novella about AI authorship that is itself an experiment in AI authorship, published under a pen name with the method explained by its author.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1228,7 +1171,7 @@ Courses, interactive explainers, tutors and reference works that teach better be
 
 ### AI History Timeline (2026)
 
-- By: Julio Cesar Prava / BiblioVerse
+- By: BiblioVerse
 - Country: Brazil
 - Category: Education & explainers
 - Also: Websites & web apps, Data & science
@@ -1240,15 +1183,15 @@ Courses, interactive explainers, tutors and reference works that teach better be
 
 A free bilingual museum of artificial intelligence, from Ada Lovelace in 1843 to today, with every milestone backed by two press articles, plus a glossary and free courses.
 
-**Where the human came in:** The author chose the milestones, found and checked the two press sources for each, and directed the editorial poster look from a reference image.
+**Where the human came in:** The author chose the milestones, found and checked the two press sources for each, and directed the editorial poster look from a reference image. This is a BiblioVerse project, made by the same people who keep this catalogue. A person reviewed everything in it.
 
-**Why it is not slop:** A history of AI that refuses to take AI's word for it: every date points to journalism a reader can open.
+**Why it is not slop:** A history of AI that refuses to take AI's word for it: every date points to press articles a reader can open.
 
-_Seed entry: written from public sources and awaiting editorial review._
+_Entry written by BiblioVerse, which made this project._
 
 ### Guia de Argumentação (2026)
 
-- By: Julio Cesar Prava / BiblioVerse
+- By: BiblioVerse
 - Country: Brazil
 - Category: Education & explainers
 - Also: Websites & web apps
@@ -1260,11 +1203,11 @@ _Seed entry: written from public sources and awaiting editorial review._
 
 A free guide with more than 300 arguments on how to argue for animals, built from a twelve-volume ethics series and generated as a static site.
 
-**Where the human came in:** Every argument was reviewed against the sources, claim by claim; analogies were checked and dissenting views named.
+**Where the human came in:** Every argument was reviewed against the sources, claim by claim; analogies were checked and dissenting views named. This is a BiblioVerse project, made by the same people who keep this catalogue. A person reviewed everything in it.
 
 **Why it is not slop:** The AI organised and drafted; a person verified. The site states its sources and its review process.
 
-_Seed entry: written from public sources and awaiting editorial review._
+_Entry written by BiblioVerse, which made this project._
 
 ## Data & science
 
@@ -1331,7 +1274,7 @@ The first AI-generated artwork sold by a major auction house: a blurred portrait
 
 **Where the human came in:** The Paris collective trained the network on fifteen thousand portraits, chose this output, printed and framed it, and wrote the fictional Belamy family around it.
 
-**Why it is not slop:** A landmark more than a masterpiece. It forced the art market to decide whether a chosen output is a work, and the credit dispute over the borrowed code is part of the lesson.
+**Why it is not slop:** A landmark more than a masterpiece. It forced the art market to decide whether a chosen output is a work, and it came with a dispute. The artist Robbie Barrat complained that his open-source code was used and the images sold without credit; Obvious said it had asked him first and modified the code, and thanked him after the auction.
 
 _Seed entry: written from public sources and awaiting editorial review._
 
@@ -1347,11 +1290,11 @@ _Seed entry: written from public sources and awaiting editorial review._
 - Visit the project: https://arstechnica.com/gaming/2021/05/an-ai-wrote-this-movie-and-its-strangely-moving/
 - Curated AI: https://curatedai.biblioverse.org/project/sunspring.html
 
-A nine-minute film whose screenplay was written entirely by a recurrent neural network and performed straight by human actors.
+A short film whose screenplay was written entirely by a recurrent neural network and performed straight by human actors.
 
 **Where the human came in:** Goodwin trained the model on sci-fi scripts; Sharp directed; Thomas Middleditch and the cast gave the nonsense emotional sense.
 
-**Why it is not slop:** A deliberate experiment with the machine's incoherence, made before the hype, and still funnier than most AI films since.
+**Why it is not slop:** A deliberate experiment with the machine's incoherence, made years before AI video became common.
 
 _Seed entry: written from public sources and awaiting editorial review._
 

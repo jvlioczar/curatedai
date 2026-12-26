@@ -56,7 +56,7 @@ PURPOSES = [
 # grau de IA: quem fez o quê
 DEGREES = [
     dict(id="assisted", en="AI-assisted", pt="Assistido por IA",
-         desc=dict(en="AI was a support tool. The work would exist without it, just slower.", pt="A IA foi ferramenta de apoio. A obra existiria sem ela, só que mais devagar.")),
+         desc=dict(en="AI was one part of the work: a support tool, or one feature inside something people built.", pt="A IA foi uma parte da obra: ferramenta de apoio ou um recurso dentro de algo que pessoas construíram.")),
     dict(id="cocreated", en="Co-created", pt="Cocriado",
          desc=dict(en="Human and AI in dialogue. Neither could have made this alone.", pt="Humano e IA em diálogo. Nenhum dos dois faria isso sozinho.")),
     dict(id="directed", en="Human-directed", pt="Dirigido por humano",
